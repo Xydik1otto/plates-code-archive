@@ -4,7 +4,7 @@
       "full_name": "micropython/micropython",
       "url": "https://github.com/micropython/micropython",
       "desc": "MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems",
-      "stars": 22249,
+      "stars": 22261,
       "lang": "C",
       "topics": [
         "embedded",
@@ -12,7 +12,7 @@
         "micropython",
         "python"
       ],
-      "pushed": "2026-11-27",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "Cross-platform",
       "matched_query": "micropython"
@@ -21,10 +21,10 @@
       "full_name": "espressif/esp-idf",
       "url": "https://github.com/espressif/esp-idf",
       "desc": "Espressif IoT Development Framework. Official development framework for Espressif SoCs.",
-      "stars": 19644,
+      "stars": 19692,
       "lang": "C",
       "topics": [],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP32/ESP8266",
       "matched_query": "esp-idf"
@@ -33,7 +33,7 @@
       "full_name": "tinygo-org/tinygo",
       "url": "https://github.com/tinygo-org/tinygo",
       "desc": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
-      "stars": 17960,
+      "stars": 18195,
       "lang": "Go",
       "topics": [
         "adafruit",
@@ -43,7 +43,7 @@
         "esp32",
         "gpio"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "Cross-platform",
       "matched_query": "tinygo"
@@ -52,14 +52,14 @@
       "full_name": "espressif/arduino-esp32",
       "url": "https://github.com/espressif/arduino-esp32",
       "desc": "Arduino core for the ESP32 family of SoCs",
-      "stars": 17831,
+      "stars": 17873,
       "lang": "C++",
       "topics": [
         "arduino",
         "esp-idf",
         "esp32"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP32/ESP8266",
       "matched_query": "esp-idf"
@@ -87,7 +87,7 @@
       "full_name": "esphome/esphome",
       "url": "https://github.com/esphome/esphome",
       "desc": "ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 by simple yet powerful configuration files and control them remotely through Home Automation systems.",
-      "stars": 12211,
+      "stars": 12249,
       "lang": "C++",
       "topics": [
         "esp32",
@@ -97,7 +97,7 @@
         "home-automation",
         "iot"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "Cross-platform",
       "matched_query": "platformio"
@@ -106,7 +106,7 @@
       "full_name": "platformio/platformio-core",
       "url": "https://github.com/platformio/platformio-core",
       "desc": "Your Gateway to Embedded Software Development Excellence :alien:",
-      "stars": 9645,
+      "stars": 9657,
       "lang": "Python",
       "topics": [
         "arduino",
@@ -116,7 +116,7 @@
         "cmsis",
         "debugging"
       ],
-      "pushed": "2026-11-09",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "Cross-platform",
       "matched_query": "platformio"
@@ -125,7 +125,7 @@
       "full_name": "hybridgroup/gobot",
       "url": "https://github.com/hybridgroup/gobot",
       "desc": "Golang framework for robotics, drones, and the Internet of Things (IoT)",
-      "stars": 9503,
+      "stars": 9504,
       "lang": "Go",
       "topics": [
         "arduino",
@@ -141,10 +141,28 @@
       "matched_query": "arduino+framework"
     },
     {
+      "full_name": "davidmonterocrespo24/velxio",
+      "url": "https://github.com/davidmonterocrespo24/velxio",
+      "desc": "Emulate Arduino, ESP32 & Raspberry Pi. in your browser. Write code, compile, and run on 19 real boards — Arduino Uno, ESP32, ESP32-C3, Raspberry Pi Pico, Raspberry Pi 3, and more. No hardware, no cloud, no limits.. Disco",
+      "stars": 4309,
+      "lang": "TypeScript",
+      "topics": [
+        "arduino",
+        "esp32",
+        "simulation",
+        "velxio",
+        "wokwi"
+      ],
+      "pushed": "2026-12-06",
+      "archived": false,
+      "platform": "ESP32",
+      "matched_query": "esp32+emulator"
+    },
+    {
       "full_name": "blinker-iot/blinker-esp-idf",
       "url": "https://github.com/blinker-iot/blinker-esp-idf",
       "desc": "An IoT Solution,Blinker library for embedded hardware. Works with ESP8266, ESP32 (idf)",
-      "stars": 4299,
+      "stars": 4296,
       "lang": "C",
       "topics": [],
       "pushed": "2025-03-14",
@@ -156,7 +174,7 @@
       "full_name": "hybridgroup/cylon",
       "url": "https://github.com/hybridgroup/cylon",
       "desc": "JavaScript framework for robotics, drones, and the Internet of Things (IoT)",
-      "stars": 4208,
+      "stars": 4207,
       "lang": "JavaScript",
       "topics": [
         "arduino",
@@ -172,28 +190,10 @@
       "matched_query": "arduino+framework"
     },
     {
-      "full_name": "davidmonterocrespo24/velxio",
-      "url": "https://github.com/davidmonterocrespo24/velxio",
-      "desc": "Emulate Arduino, ESP32 & Raspberry Pi. in your browser. Write code, compile, and run on 19 real boards — Arduino Uno, ESP32, ESP32-C3, Raspberry Pi Pico, Raspberry Pi 3, and more. No hardware, no cloud, no limits.. Disco",
-      "stars": 4089,
-      "lang": "TypeScript",
-      "topics": [
-        "arduino",
-        "esp32",
-        "simulation",
-        "velxio",
-        "wokwi"
-      ],
-      "pushed": "2026-11-30",
-      "archived": false,
-      "platform": "ESP32",
-      "matched_query": "esp32+emulator"
-    },
-    {
       "full_name": "ailyProject/aily-blockly",
       "url": "https://github.com/ailyProject/aily-blockly",
       "desc": "AI IDE for hardware development, support Arduino, MicroPython, ESP32, STM32, RP2040, Nrf5x...",
-      "stars": 3888,
+      "stars": 3893,
       "lang": "TypeScript",
       "topics": [
         "ai",
@@ -202,7 +202,7 @@
         "ide",
         "iot"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "Cross-platform",
       "matched_query": "micropython"
@@ -211,7 +211,7 @@
       "full_name": "M-Abozaid/esp32-c3-adblock",
       "url": "https://github.com/M-Abozaid/esp32-c3-adblock",
       "desc": "Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit FNV-1a hashes in flash, binary-searched. UDP DNS sinkhole + web dashboard. https://youtube.com/shorts/RaxszOUMi8E?feature=share",
-      "stars": 3691,
+      "stars": 3721,
       "lang": "C++",
       "topics": [
         "adblocker",
@@ -230,7 +230,7 @@
       "full_name": "crankyoldgit/IRremoteESP8266",
       "url": "https://github.com/crankyoldgit/IRremoteESP8266",
       "desc": "Infrared remote library for ESP8266/ESP32: send and receive infrared signals with multiple protocols. Based on: https://github.com/shirriff/Arduino-IRremote/",
-      "stars": 3681,
+      "stars": 3687,
       "lang": "C++",
       "topics": [
         "940nm",
@@ -313,7 +313,7 @@
       "full_name": "agucova/awesome-esp",
       "url": "https://github.com/agucova/awesome-esp",
       "desc": "📶 A curated list of awesome ESP8266/32 projects and code",
-      "stars": 2839,
+      "stars": 2843,
       "lang": null,
       "topics": [
         "arduino",
@@ -332,7 +332,7 @@
       "full_name": "martin-ger/esp32_nat_router",
       "url": "https://github.com/martin-ger/esp32_nat_router",
       "desc": "An AI-enabled NAT Router/Firewall for the ESP32",
-      "stars": 2305,
+      "stars": 2316,
       "lang": "C",
       "topics": [
         "dhcp-server",
@@ -351,7 +351,7 @@
       "full_name": "esp-rs/esp-hal",
       "url": "https://github.com/esp-rs/esp-hal",
       "desc": "no_std Hardware Abstraction Layers for ESP32 microcontrollers",
-      "stars": 2221,
+      "stars": 2232,
       "lang": "Rust",
       "topics": [
         "embedded",
@@ -359,7 +359,7 @@
         "esp32",
         "rust"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "Rust/embedded",
       "matched_query": "rust+embedded+no-std"
@@ -369,18 +369,18 @@
     {
       "full_name": "lvgl/lvgl",
       "url": "https://github.com/lvgl/lvgl",
-      "desc": "LVGL is a free, full-featured embedded UI library for small MCUs and 3D-capable MPUs, enhanced by LVGL Pro, a professional editor and tooling.",
-      "stars": 25289,
+      "desc": "A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Use it directly in C, or go declarative with LVGL XML for AI integration, Figma import, live preview, and UI updates without reflashing.",
+      "stars": 25346,
       "lang": "C",
       "topics": [
-        "arduino",
         "c",
         "cpp",
+        "declarative",
         "display",
         "e-ink-display",
         "embedded-ui"
       ],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "Cross-platform",
       "matched_query": "topic:lvgl"
@@ -389,7 +389,7 @@
       "full_name": "FASTSHIFT/X-TRACK",
       "url": "https://github.com/FASTSHIFT/X-TRACK",
       "desc": "A GPS bicycle speedometer that supports offline maps and track recording ",
-      "stars": 6332,
+      "stars": 6335,
       "lang": "C",
       "topics": [
         "bicycle",
@@ -408,7 +408,7 @@
       "full_name": "Bodmer/TFT_eSPI",
       "url": "https://github.com/Bodmer/TFT_eSPI",
       "desc": "Arduino and PlatformIO IDE compatible TFT library optimised for the Raspberry Pi Pico (RP2040), STM32, ESP8266 and ESP32 that supports different driver chips",
-      "stars": 4986,
+      "stars": 4990,
       "lang": "C",
       "topics": [
         "arduino",
@@ -427,7 +427,7 @@
       "full_name": "ZSWatch/ZSWatch",
       "url": "https://github.com/ZSWatch/ZSWatch",
       "desc": "ZSWatch - the Open Source Zephyr™ based Smartwatch, including both HW and FW.",
-      "stars": 3468,
+      "stars": 3479,
       "lang": "C",
       "topics": [
         "angle-of-arrival",
@@ -446,7 +446,7 @@
       "full_name": "No-Chicken/OV-Watch",
       "url": "https://github.com/No-Chicken/OV-Watch",
       "desc": "A powerful Smart Watch based on STM32, FreeRTOS, LVGL.",
-      "stars": 2627,
+      "stars": 2637,
       "lang": "C",
       "topics": [
         "freertos",
@@ -463,7 +463,7 @@
       "full_name": "0015/ThatProject",
       "url": "https://github.com/0015/ThatProject",
       "desc": "*That Project's project repository",
-      "stars": 2492,
+      "stars": 2495,
       "lang": "C",
       "topics": [
         "camera",
@@ -501,7 +501,7 @@
       "full_name": "adafruit/Adafruit_SSD1306",
       "url": "https://github.com/adafruit/Adafruit_SSD1306",
       "desc": "Arduino library for SSD1306 monochrome 128x64 and 128x32 OLEDs",
-      "stars": 2129,
+      "stars": 2133,
       "lang": "C++",
       "topics": [
         "arduino-library"
@@ -515,8 +515,8 @@
       "full_name": "eez-open/studio",
       "url": "https://github.com/eez-open/studio",
       "desc": "Cross-platform low-code GUI and automation",
-      "stars": 1892,
-      "lang": "JavaScript",
+      "stars": 1898,
+      "lang": "TypeScript",
       "topics": [
         "eez-studio",
         "flow-based-programming",
@@ -525,7 +525,7 @@
         "scpi-commands",
         "scpi-instrument"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "Cross-platform",
       "matched_query": "topic:lvgl"
@@ -534,7 +534,7 @@
       "full_name": "Fr4nkFletcher/ESP32-Marauder-Cheap-Yellow-Display",
       "url": "https://github.com/Fr4nkFletcher/ESP32-Marauder-Cheap-Yellow-Display",
       "desc": "ESP32Marauder Cheap Yellow Display",
-      "stars": 1828,
+      "stars": 1834,
       "lang": "C",
       "topics": [
         "cheap-yellow-display",
@@ -553,7 +553,7 @@
       "full_name": "juj/fbcp-ili9341",
       "url": "https://github.com/juj/fbcp-ili9341",
       "desc": "A blazing fast display driver for SPI-based LCD displays for Raspberry Pi A, B, 2, 3, 4 and Zero",
-      "stars": 1818,
+      "stars": 1819,
       "lang": "C++",
       "topics": [],
       "pushed": "2024-02-05",
@@ -565,7 +565,7 @@
       "full_name": "OMOTE-Community/OMOTE-Firmware",
       "url": "https://github.com/OMOTE-Community/OMOTE-Firmware",
       "desc": "Open Source Remote - Firmware",
-      "stars": 1810,
+      "stars": 1813,
       "lang": "C++",
       "topics": [
         "ble",
@@ -581,10 +581,29 @@
       "matched_query": "topic:lvgl"
     },
     {
+      "full_name": "MaxGramser/homeassistant_espscreen",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "desc": "Tessera: beautiful, easy touch screens for Home Assistant on affordable ESP32 panels, 2.8 to 10.1 inch (CYD, Guition, Waveshare). Drag-and-drop editor, no YAML, no MQTT.",
+      "stars": 1505,
+      "lang": "Python",
+      "topics": [
+        "cyd",
+        "esp32",
+        "esp32-2432s028r",
+        "esp32-p4",
+        "esp32-s3",
+        "esphome"
+      ],
+      "pushed": "2026-12-07",
+      "archived": false,
+      "platform": "Cross-platform",
+      "matched_query": "topic:lvgl"
+    },
+    {
       "full_name": "ttrftech/NanoVNA",
       "url": "https://github.com/ttrftech/NanoVNA",
       "desc": "Very Tiny Palmtop Vector Network Analyzer",
-      "stars": 1443,
+      "stars": 1444,
       "lang": "C",
       "topics": [
         "chibios",
@@ -598,25 +617,6 @@
       "archived": false,
       "platform": "Cross-platform",
       "matched_query": "ili9341"
-    },
-    {
-      "full_name": "MaxGramser/homeassistant_espscreen",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "desc": "Tessera: beautiful, easy touch screens for Home Assistant on affordable ESP32 panels, 2.8 to 10.1 inch (CYD, Guition, Waveshare). Drag-and-drop editor, no YAML, no MQTT.",
-      "stars": 1413,
-      "lang": "Python",
-      "topics": [
-        "cyd",
-        "esp32",
-        "esp32-2432s028r",
-        "esp32-p4",
-        "esp32-s3",
-        "esphome"
-      ],
-      "pushed": "2026-11-30",
-      "archived": false,
-      "platform": "Cross-platform",
-      "matched_query": "topic:lvgl"
     },
     {
       "full_name": "ImpulseAdventure/GUIslice",
@@ -638,6 +638,25 @@
       "matched_query": "touchscreen+esp32"
     },
     {
+      "full_name": "dmellok/tesserae",
+      "url": "https://github.com/dmellok/tesserae",
+      "desc": "Self-hosted dashboards for e-ink and LCD screens. Compose in a browser; render on the server or draw natively on the device. Since May 2026.",
+      "stars": 1359,
+      "lang": "Python",
+      "topics": [
+        "cyd",
+        "dashboard",
+        "e-ink",
+        "e-paper",
+        "esp32",
+        "home-assistant"
+      ],
+      "pushed": "2026-12-07",
+      "archived": false,
+      "platform": "Cross-platform",
+      "matched_query": "topic:lvgl"
+    },
+    {
       "full_name": "lvgl/lv_esp_idf",
       "url": "https://github.com/lvgl/lv_esp_idf",
       "desc": "LVGL ported to ESP32 including various display and touchpad drivers",
@@ -650,26 +669,7 @@
         "lvgl",
         "ui"
       ],
-      "pushed": "2026-11-25",
-      "archived": false,
-      "platform": "Cross-platform",
-      "matched_query": "topic:lvgl"
-    },
-    {
-      "full_name": "koosoli/ESPHomeDesigner",
-      "url": "https://github.com/koosoli/ESPHomeDesigner",
-      "desc": "A visual drag-and-drop editor for ESPHome displays (E-Ink, OLED, LCD, Touch), running as a Home Assistant integration or a standalone web app.",
-      "stars": 1168,
-      "lang": "JavaScript",
-      "topics": [
-        "custom-component",
-        "dashboard",
-        "editor",
-        "eink",
-        "esp32",
-        "esphome"
-      ],
-      "pushed": "2026-10-17",
+      "pushed": "2026-12-01",
       "archived": false,
       "platform": "Cross-platform",
       "matched_query": "topic:lvgl"
@@ -678,10 +678,10 @@
       "full_name": "yashmulgaonkar/halo",
       "url": "https://github.com/yashmulgaonkar/halo",
       "desc": "An open-source, ESP32-powered air quality monitor with an RGB ring, touchscreen, and comprehensive environmental sensors. Firmware installer: https://yashmulgaonkar.github.io/halo/",
-      "stars": 962,
+      "stars": 963,
       "lang": "C++",
       "topics": [],
-      "pushed": "2026-11-28",
+      "pushed": "2026-12-03",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "touchscreen+esp32"
@@ -690,7 +690,7 @@
       "full_name": "loboris/MicroPython_ESP32_psRAM_LoBo",
       "url": "https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo",
       "desc": "MicroPython for ESP32 with psRAM support",
-      "stars": 875,
+      "stars": 876,
       "lang": "C",
       "topics": [
         "display",
@@ -728,7 +728,7 @@
       "full_name": "russhughes/st7789_mpy",
       "url": "https://github.com/russhughes/st7789_mpy",
       "desc": "Fast MicroPython driver for  ST7789 display module written in C",
-      "stars": 729,
+      "stars": 730,
       "lang": "Python",
       "topics": [
         "bitmap-font",
@@ -747,7 +747,7 @@
       "full_name": "DustinWatts/FreeTouchDeck",
       "url": "https://github.com/DustinWatts/FreeTouchDeck",
       "desc": "For interfacing with Windows/macOS/Linux using an ESP32, a touchscreen and BLE.",
-      "stars": 721,
+      "stars": 722,
       "lang": "C",
       "topics": [],
       "pushed": "2024-05-22",
@@ -759,7 +759,7 @@
       "full_name": "rzeldent/esp32-smartdisplay",
       "url": "https://github.com/rzeldent/esp32-smartdisplay",
       "desc": "PlatformIO library LVGL Drivers for Sunton Smart display boards (CYD Cheap Yellow Display). This library supports these boards without any effort. ESP32-2432S024N/R/C, ESP32-2432S028R/C, ESP32-3248S035R/C, ESP32_8048S070",
-      "stars": 707,
+      "stars": 708,
       "lang": "C",
       "topics": [
         "arduino",
@@ -797,7 +797,7 @@
       "full_name": "h-RAT/Willy_Firmware_V2_ESP32_Flipper_Zero_Alternative",
       "url": "https://github.com/h-RAT/Willy_Firmware_V2_ESP32_Flipper_Zero_Alternative",
       "desc": "Willy Firmware is an alternative to Flipper Zero. | Board: ESP32 T-Display-S3 - Module: CC1101 - Display: Touchscreen - Compatible Flipper Zero file.",
-      "stars": 684,
+      "stars": 686,
       "lang": "HTML",
       "topics": [
         "cc1101",
@@ -835,7 +835,7 @@
       "full_name": "bitbank2/Thermal_Printer",
       "url": "https://github.com/bitbank2/Thermal_Printer",
       "desc": "Arduino library to draw text and graphics on BLE thermal printers",
-      "stars": 528,
+      "stars": 531,
       "lang": "C",
       "topics": [],
       "pushed": "2025-06-15",
@@ -849,7 +849,7 @@
       "full_name": "s60sc/ESP32-CAM_MJPEG2SD",
       "url": "https://github.com/s60sc/ESP32-CAM_MJPEG2SD",
       "desc": "ESP32 Camera motion capture application to record JPEGs to SD card as AVI files and stream to browser as MJPEG. If a microphone is installed then a WAV file is also created. Files can be uploaded via FTP or downloaded to",
-      "stars": 1799,
+      "stars": 1810,
       "lang": "C++",
       "topics": [
         "arduino-esp32",
@@ -859,7 +859,7 @@
         "esp32-cam",
         "esp32s3"
       ],
-      "pushed": "2026-11-22",
+      "pushed": "2026-12-04",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "camera+esp32-cam"
@@ -868,7 +868,7 @@
       "full_name": "easytarget/esp32-cam-webserver",
       "url": "https://github.com/easytarget/esp32-cam-webserver",
       "desc": "Expanded version of the Espressif ESP webcam",
-      "stars": 1544,
+      "stars": 1543,
       "lang": "C",
       "topics": [
         "ai-thinker",
@@ -906,7 +906,7 @@
       "full_name": "mikalhart/TinyGPSPlus",
       "url": "https://github.com/mikalhart/TinyGPSPlus",
       "desc": "A new, customizable Arduino NMEA parsing library",
-      "stars": 1290,
+      "stars": 1292,
       "lang": "C++",
       "topics": [],
       "pushed": "2024-05-20",
@@ -918,7 +918,7 @@
       "full_name": "21cncstudio/project_aura",
       "url": "https://github.com/21cncstudio/project_aura",
       "desc": "ESP32‑S3 air‑quality station with LVGL UI, MQTT, Home Assistant",
-      "stars": 803,
+      "stars": 830,
       "lang": "C",
       "topics": [
         "3d-printing",
@@ -928,7 +928,7 @@
         "diy",
         "esp32"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-02",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "topic:sensors+topic:esp32"
@@ -937,7 +937,7 @@
       "full_name": "eried/flipperzero-mayhem",
       "url": "https://github.com/eried/flipperzero-mayhem",
       "desc": "Perfect companion for your Flipper Zero. ESP32 with WiFi, BT/BLE, micro-SD, camera+PSRAM, flashlight and extras: NRF24/CC1101, 3V/5V sensors",
-      "stars": 738,
+      "stars": 741,
       "lang": "C++",
       "topics": [
         "esp32",
@@ -956,7 +956,7 @@
       "full_name": "yoursunny/esp32cam",
       "url": "https://github.com/yoursunny/esp32cam",
       "desc": "OV2640 camera on ESP32-CAM, Arduino library",
-      "stars": 691,
+      "stars": 690,
       "lang": "C++",
       "topics": [
         "arduino-library",
@@ -973,7 +973,7 @@
       "full_name": "timmbogner/Farm-Data-Relay-System",
       "url": "https://github.com/timmbogner/Farm-Data-Relay-System",
       "desc": "A system that uses ESP-NOW, LoRa, and other protocols to transport sensor data in remote areas without relying on WiFi.",
-      "stars": 634,
+      "stars": 635,
       "lang": "C",
       "topics": [
         "agriculture",
@@ -1036,7 +1036,7 @@
       "full_name": "adafruit/Adafruit_BME280_Library",
       "url": "https://github.com/adafruit/Adafruit_BME280_Library",
       "desc": "Arduino Library for BME280 sensors",
-      "stars": 395,
+      "stars": 396,
       "lang": "C++",
       "topics": [
         "arduino-library"
@@ -1050,7 +1050,7 @@
       "full_name": "Tech1k/helloesp",
       "url": "https://github.com/Tech1k/helloesp",
       "desc": "A public website hosted on an ESP32.",
-      "stars": 388,
+      "stars": 389,
       "lang": "HTML",
       "topics": [
         "arduino",
@@ -1069,7 +1069,7 @@
       "full_name": "hannseman/homebridge-mi-hygrothermograph",
       "url": "https://github.com/hannseman/homebridge-mi-hygrothermograph",
       "desc": "Homebridge plugin for the Xiaomi Mi Bluetooth Temperature and Humidity Sensor",
-      "stars": 272,
+      "stars": 271,
       "lang": "JavaScript",
       "topics": [
         "bluetooth-low-energy",
@@ -1149,7 +1149,7 @@
       "full_name": "supergreenlab/SuperGreenOS",
       "url": "https://github.com/supergreenlab/SuperGreenOS",
       "desc": "🧠 SuperGreenOS home farming automation software for esp32, all in one package, and controllable from your smartphone, pc, mac, linux, toaster, plumbus, whatnot...",
-      "stars": 222,
+      "stars": 224,
       "lang": "C",
       "topics": [
         "alerts",
@@ -1203,29 +1203,10 @@
       "matched_query": "camera+esp32-cam"
     },
     {
-      "full_name": "FreeFivemAssets/winforge-gaming-utility",
-      "url": "https://github.com/FreeFivemAssets/winforge-gaming-utility",
-      "desc": "WinForge Gaming Utility: Open-Source Windows Hardware Tuning and Performance Control",
-      "stars": 211,
-      "lang": "HTML",
-      "topics": [
-        "dlss-5",
-        "dlss-5-cyberpunk",
-        "dlss-5-nvidia",
-        "dlss-5-release",
-        "dlss-5-renodx",
-        "dlss-5-reshade"
-      ],
-      "pushed": "2026-11-30",
-      "archived": false,
-      "platform": "Cross-platform",
-      "matched_query": "topic:temperature-sensor"
-    },
-    {
       "full_name": "oleost/VisionState",
       "url": "https://github.com/oleost/VisionState",
       "desc": "Turn your cameras into Home Assistant sensors with a local AI: garage door open/closed, people and cars, water, gas and power meters read by any camera or ESP32-CAM. 100% local, any CPU.",
-      "stars": 211,
+      "stars": 213,
       "lang": "Python",
       "topics": [
         "computer-vision",
@@ -1235,7 +1216,7 @@
         "esphome",
         "face-recognition"
       ],
-      "pushed": "2026-11-27",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "camera+esp32-cam"
@@ -1263,7 +1244,7 @@
       "full_name": "cpainchaud/RFLink32",
       "url": "https://github.com/cpainchaud/RFLink32",
       "desc": "RFLink for ESP, with MQTT client",
-      "stars": 198,
+      "stars": 200,
       "lang": "C",
       "topics": [
         "diy",
@@ -1273,10 +1254,27 @@
         "home-assistant",
         "home-automation"
       ],
-      "pushed": "2026-11-19",
+      "pushed": "2026-12-01",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "topic:sensors+topic:esp32"
+    },
+    {
+      "full_name": "kevinmehall/rtlsdr-433m-sensor",
+      "url": "https://github.com/kevinmehall/rtlsdr-433m-sensor",
+      "desc": "Decoder for Oregon Scientific v1 protocol wireless temperature sensors with RTL-SDR and GNU Radio.",
+      "stars": 185,
+      "lang": "Python",
+      "topics": [
+        "gnuradio",
+        "rtl-sdr",
+        "software-defined-radio",
+        "temperature-sensor"
+      ],
+      "pushed": "2017-03-25",
+      "archived": false,
+      "platform": "Cross-platform",
+      "matched_query": "topic:temperature-sensor"
     }
   ],
   "connectivity": [
@@ -1284,7 +1282,7 @@
       "full_name": "justcallmekoko/ESP32Marauder",
       "url": "https://github.com/justcallmekoko/ESP32Marauder",
       "desc": "A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32",
-      "stars": 13285,
+      "stars": 13358,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -1294,7 +1292,7 @@
         "deauthentication",
         "defensive"
       ],
-      "pushed": "2026-11-21",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "topic:bluetooth+esp32"
@@ -1303,7 +1301,7 @@
       "full_name": "EmenstaNougat/ESP32-BlueJammer",
       "url": "https://github.com/EmenstaNougat/ESP32-BlueJammer",
       "desc": "The ESP32-BlueJammer (Bluetooth jammer, BLE jammer, WiFi jammer, RC jammer) disrupts 2.4GHz communications. Using an ESP32 and nRF24 modules, it generates noise and unnecessary packets, causing interference between the d",
-      "stars": 9058,
+      "stars": 9125,
       "lang": null,
       "topics": [
         "bluetooth",
@@ -1322,7 +1320,7 @@
       "full_name": "meshtastic/firmware",
       "url": "https://github.com/meshtastic/firmware",
       "desc": "The official firmware for Meshtastic, an open-source, off-grid mesh communication system.",
-      "stars": 8655,
+      "stars": 8702,
       "lang": "C++",
       "topics": [
         "esp32",
@@ -1332,7 +1330,7 @@
         "lora",
         "mesh"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "lora+esp32"
@@ -1341,7 +1339,7 @@
       "full_name": "tzapu/WiFiManager",
       "url": "https://github.com/tzapu/WiFiManager",
       "desc": "ESP8266 WiFi Connection manager with web captive portal",
-      "stars": 7315,
+      "stars": 7320,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -1359,7 +1357,7 @@
       "full_name": "geo-tp/ESP32-Bit-Pirate",
       "url": "https://github.com/geo-tp/ESP32-Bit-Pirate",
       "desc": "A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol ",
-      "stars": 6460,
+      "stars": 6501,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -1369,7 +1367,7 @@
         "eeprom",
         "esp32"
       ],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "topic:bluetooth+esp32"
@@ -1378,7 +1376,7 @@
       "full_name": "ExpressLRS/ExpressLRS",
       "url": "https://github.com/ExpressLRS/ExpressLRS",
       "desc": "High Performance Open Source Radio Control Link",
-      "stars": 5525,
+      "stars": 5542,
       "lang": "C",
       "topics": [
         "drone",
@@ -1388,7 +1386,7 @@
         "lora",
         "lr1121"
       ],
-      "pushed": "2026-11-26",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "lora+esp32"
@@ -1397,7 +1395,7 @@
       "full_name": "cifertech/ESP32-DIV",
       "url": "https://github.com/cifertech/ESP32-DIV",
       "desc": "ESP32DIV is a multi-purpose wireless offensive and defensive toolkit powered by an ESP32",
-      "stars": 4434,
+      "stars": 4480,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -1416,7 +1414,7 @@
       "full_name": "T-vK/ESP32-BLE-Keyboard",
       "url": "https://github.com/T-vK/ESP32-BLE-Keyboard",
       "desc": "Bluetooth LE Keyboard library for the ESP32 (Arduino IDE compatible)",
-      "stars": 3208,
+      "stars": 3211,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -1435,7 +1433,7 @@
       "full_name": "gioblu/PJON",
       "url": "https://github.com/gioblu/PJON",
       "desc": "PJON (Padded Jittering Operative Network) is an experimental, arduino-compatible, multi-master, multi-media network protocol.",
-      "stars": 2834,
+      "stars": 2838,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -1454,7 +1452,7 @@
       "full_name": "nRF24/RF24",
       "url": "https://github.com/nRF24/RF24",
       "desc": "OSI Layer 2 driver for nRF24L01 on Arduino & Raspberry Pi/Linux Devices",
-      "stars": 2490,
+      "stars": 2491,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -1464,7 +1462,7 @@
         "nrf24l01",
         "rf24"
       ],
-      "pushed": "2026-11-10",
+      "pushed": "2026-12-01",
       "archived": false,
       "platform": "Arduino",
       "matched_query": "nrf24l01+arduino"
@@ -1483,7 +1481,7 @@
         "esp32",
         "esp8266"
       ],
-      "pushed": "2026-11-14",
+      "pushed": "2026-12-03",
       "archived": false,
       "platform": "Arduino",
       "matched_query": "gsm+sim800+arduino"
@@ -1492,7 +1490,7 @@
       "full_name": "cifertech/nRFBox",
       "url": "https://github.com/cifertech/nRFBox",
       "desc": "Open-source ESP32-powered tool to scan, jam, spoof, and master BLE, Wi-Fi, and 2.4GHz networks.",
-      "stars": 2166,
+      "stars": 2188,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -1511,7 +1509,7 @@
       "full_name": "JesseCHale/HaleHound-CYD",
       "url": "https://github.com/JesseCHale/HaleHound-CYD",
       "desc": "ESP32-DIV HaleHound Edition for Cheap Yellow Display - Multi-protocol offensive security toolkit",
-      "stars": 1961,
+      "stars": 1977,
       "lang": null,
       "topics": [
         "bluetooth",
@@ -1530,7 +1528,7 @@
       "full_name": "cifertech/RF-Clown",
       "url": "https://github.com/cifertech/RF-Clown",
       "desc": "BLE and Bluetooth Jammer with nRF24L01 and ESP32",
-      "stars": 1958,
+      "stars": 1974,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -1549,7 +1547,7 @@
       "full_name": "meshtastic/Meshtastic-Android",
       "url": "https://github.com/meshtastic/Meshtastic-Android",
       "desc": "Android application for Meshtastic",
-      "stars": 1957,
+      "stars": 1966,
       "lang": "Kotlin",
       "topics": [
         "android",
@@ -1559,7 +1557,7 @@
         "gps",
         "iot"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "lora+esp32"
@@ -1568,7 +1566,7 @@
       "full_name": "whitecatboard/Lua-RTOS-ESP32",
       "url": "https://github.com/whitecatboard/Lua-RTOS-ESP32",
       "desc": "Lua RTOS for ESP32",
-      "stars": 1338,
+      "stars": 1339,
       "lang": "C",
       "topics": [
         "esp32",
@@ -1587,7 +1585,7 @@
       "full_name": "DroneBridge/ESP32",
       "url": "https://github.com/DroneBridge/ESP32",
       "desc": "DroneBridge for ESP32. A secure & transparent telemetry link with support for WiFi and ESP-NOW. Supporting MAVLink, MSP, LTM or any other protocol",
-      "stars": 1155,
+      "stars": 1161,
       "lang": "C",
       "topics": [
         "ardupilot",
@@ -1597,7 +1595,7 @@
         "dronebridge",
         "esp32"
       ],
-      "pushed": "2026-10-26",
+      "pushed": "2026-12-05",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "esp-now+esp32"
@@ -1606,7 +1604,7 @@
       "full_name": "MatthewKuKanich/CAN_Commander",
       "url": "https://github.com/MatthewKuKanich/CAN_Commander",
       "desc": "CAN Commander is a comprehensive tool designed for the reverse engineering of CAN (Controller Area Network) bus systems. This project aims to provide a robust platform for automotive enthusiasts, engineers, and security ",
-      "stars": 1097,
+      "stars": 1107,
       "lang": "C",
       "topics": [
         "automotive",
@@ -1625,7 +1623,7 @@
       "full_name": "W0rthlessS0ul/nRF24_jammer",
       "url": "https://github.com/W0rthlessS0ul/nRF24_jammer",
       "desc": "The nRF24 jammer is a powerful tool that requires an ESP32 and configurable numbers of NRF24 modules to assemble. It is designed to create interference, disrupting the normal operation of Bluetooth devices 🔊, BLE technol",
-      "stars": 1044,
+      "stars": 1055,
       "lang": "C",
       "topics": [
         "ble",
@@ -1644,7 +1642,7 @@
       "full_name": "lyusupov/SoftRF",
       "url": "https://github.com/lyusupov/SoftRF",
       "desc": ":airplane:  Multi-functional, compatible DIY general aviation proximity awareness system",
-      "stars": 1043,
+      "stars": 1044,
       "lang": "C",
       "topics": [
         "ads-b",
@@ -1654,7 +1652,7 @@
         "flarm",
         "gliding"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "lora+esp32"
@@ -1663,7 +1661,7 @@
       "full_name": "HelTecAutomation/Heltec_ESP32",
       "url": "https://github.com/HelTecAutomation/Heltec_ESP32",
       "desc": "Arduino library for Heltec ESP32 (or ESP32+LoRa) based boards",
-      "stars": 925,
+      "stars": 926,
       "lang": "C",
       "topics": [],
       "pushed": "2026-08-24",
@@ -1675,7 +1673,7 @@
       "full_name": "rtlopez/esp-fc",
       "url": "https://github.com/rtlopez/esp-fc",
       "desc": "Flight controller software for hobbyist - build your own flight controller.",
-      "stars": 907,
+      "stars": 916,
       "lang": "C",
       "topics": [
         "drone",
@@ -1685,7 +1683,7 @@
         "esp-now",
         "esp32"
       ],
-      "pushed": "2026-11-28",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "esp-now+esp32"
@@ -1694,7 +1692,7 @@
       "full_name": "espressif/esp-now",
       "url": "https://github.com/espressif/esp-now",
       "desc": "A connectionless Wi-Fi communication protocol",
-      "stars": 823,
+      "stars": 825,
       "lang": "C",
       "topics": [
         "control",
@@ -1712,7 +1710,7 @@
       "full_name": "ropg/heltec_esp32_lora_v3",
       "url": "https://github.com/ropg/heltec_esp32_lora_v3",
       "desc": "Proper working Arduino library for the Heltec ESP32 LoRa v3 board, as well as for Wireless Stick v3 and Wireless Stick Lite v3. Uses RadioLib",
-      "stars": 719,
+      "stars": 721,
       "lang": "C++",
       "topics": [],
       "pushed": "2025-01-01",
@@ -1726,7 +1724,7 @@
       "full_name": "ruvnet/RuView",
       "url": "https://github.com/ruvnet/RuView",
       "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "stars": 105598,
+      "stars": 106404,
       "lang": "Rust",
       "topics": [
         "claude",
@@ -1736,7 +1734,7 @@
         "home-assistant",
         "home-automation"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "home-assistant+esp32"
@@ -1745,7 +1743,7 @@
       "full_name": "arendst/Tasmota",
       "url": "https://github.com/arendst/Tasmota",
       "desc": "Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full d",
-      "stars": 25049,
+      "stars": 25064,
       "lang": "C",
       "topics": [
         "arduino",
@@ -1755,7 +1753,7 @@
         "firmware",
         "iot"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP",
       "matched_query": "tasmota"
@@ -1764,7 +1762,7 @@
       "full_name": "wled/WLED",
       "url": "https://github.com/wled/WLED",
       "desc": "Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi!",
-      "stars": 19148,
+      "stars": 19180,
       "lang": "C++",
       "topics": [
         "esp32",
@@ -1773,7 +1771,7 @@
         "led",
         "light"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP8266/ESP32",
       "matched_query": "wled"
@@ -1782,7 +1780,7 @@
       "full_name": "francescopace/espectre",
       "url": "https://github.com/francescopace/espectre",
       "desc": "Wi-Fi motion sensing platform for ESP32. C++ SDK, ESPHome, Native, and Matter frontends, browser tools, and a CLI for the full device lifecycle. GPLv3 and commercial licensing.",
-      "stars": 9905,
+      "stars": 9946,
       "lang": "Python",
       "topics": [
         "arduino-library",
@@ -1792,7 +1790,7 @@
         "esp-32",
         "espectre"
       ],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "ESP",
       "matched_query": "esphome"
@@ -1820,7 +1818,7 @@
       "full_name": "1technophile/OpenMQTTGateway",
       "url": "https://github.com/1technophile/OpenMQTTGateway",
       "desc": "MQTT gateway for ESP8266 or ESP32 with bidirectional 433mhz/315mhz/868mhz, Infrared communications, BLE, Bluetooth, beacons detection, mi flora, mi jia, LYWSD02, LYWSD03MMC, Mi Scale, TPMS, BBQ thermometer compatibility ",
-      "stars": 4132,
+      "stars": 4136,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -1830,7 +1828,7 @@
         "bridge",
         "esp32"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "Cross-platform",
       "matched_query": "platformio"
@@ -1839,7 +1837,7 @@
       "full_name": "hyperion-project/hyperion.ng",
       "url": "https://github.com/hyperion-project/hyperion.ng",
       "desc": "The successor to Hyperion aka Hyperion Next Generation",
-      "stars": 3992,
+      "stars": 3995,
       "lang": "C++",
       "topics": [
         "adalight",
@@ -1849,7 +1847,7 @@
         "capture",
         "cololight"
       ],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP8266/ESP32",
       "matched_query": "wled"
@@ -1858,7 +1856,7 @@
       "full_name": "jxlarrea/kiosk-satellite",
       "url": "https://github.com/jxlarrea/kiosk-satellite",
       "desc": "Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the ground up.",
-      "stars": 3121,
+      "stars": 3240,
       "lang": "Dart",
       "topics": [
         "android",
@@ -1868,7 +1866,7 @@
         "camera",
         "dlna"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP",
       "matched_query": "esphome"
@@ -1877,7 +1875,7 @@
       "full_name": "smartHomeHub/SmartIR",
       "url": "https://github.com/smartHomeHub/SmartIR",
       "desc": "Home Assistant integration to manage climate systems, TVs, fans and lights using IR/RF controllers. Compatible with Broadlink, Xiaomi, MQTT, LOOKin and ESPHome",
-      "stars": 2874,
+      "stars": 2878,
       "lang": "Python",
       "topics": [
         "broadlink",
@@ -1896,7 +1894,7 @@
       "full_name": "openshwprojects/OpenBK7231T_App",
       "url": "https://github.com/openshwprojects/OpenBK7231T_App",
       "desc": "Open source firmware (Tasmota/Esphome replacement) for BK7231T, BK7231N, BL2028N, T34, XR809, W800/W801, W600/W601, BL602, LN882H, Realtek chips and more",
-      "stars": 2375,
+      "stars": 2390,
       "lang": "C",
       "topics": [
         "bk7231",
@@ -1906,7 +1904,7 @@
         "home-assistant",
         "iot"
       ],
-      "pushed": "2026-11-25",
+      "pushed": "2026-12-01",
       "archived": false,
       "platform": "ESP",
       "matched_query": "esphome"
@@ -1915,7 +1913,7 @@
       "full_name": "awawa-dev/HyperHDR",
       "url": "https://github.com/awawa-dev/HyperHDR",
       "desc": "Next-gen open source ambient lighting system featuring a high-precision floating-point color pipeline breaking legacy RGB 24-bit limits. Includes advanced smoothing with inertia and adaptive temporal dithering for perfec",
-      "stars": 2349,
+      "stars": 2359,
       "lang": "C++",
       "topics": [
         "adalight",
@@ -1925,7 +1923,7 @@
         "esp32",
         "hdr"
       ],
-      "pushed": "2026-11-14",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "ESP8266/ESP32",
       "matched_query": "wled"
@@ -1934,7 +1932,7 @@
       "full_name": "agittins/bermuda",
       "url": "https://github.com/agittins/bermuda",
       "desc": "Bermuda Bluetooth/BLE Triangulation / Trilateration for HomeAssistant",
-      "stars": 2179,
+      "stars": 2195,
       "lang": "Python",
       "topics": [
         "ble",
@@ -1944,7 +1942,7 @@
         "esphome",
         "hacs-integration"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-03",
       "archived": false,
       "platform": "ESP",
       "matched_query": "esphome"
@@ -1953,7 +1951,7 @@
       "full_name": "LedFx/LedFx",
       "url": "https://github.com/LedFx/LedFx",
       "desc": "LedFx is a network based LED effect engine designed to deliver advanced real-time audio effects to a wide variety of devices.",
-      "stars": 2115,
+      "stars": 2119,
       "lang": "Python",
       "topics": [
         "audio-processing",
@@ -1963,7 +1961,7 @@
         "music-visualizer",
         "python"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP8266/ESP32",
       "matched_query": "wled"
@@ -1988,25 +1986,10 @@
       "matched_query": "esphome"
     },
     {
-      "full_name": "adonno/tagreader",
-      "url": "https://github.com/adonno/tagreader",
-      "desc": "Simple to build/use NFC tag reader, specially created for Home Assistant",
-      "stars": 1625,
-      "lang": "Shell",
-      "topics": [
-        "esphome",
-        "tag-reader"
-      ],
-      "pushed": "2026-04-27",
-      "archived": false,
-      "platform": "ESP",
-      "matched_query": "esphome"
-    },
-    {
       "full_name": "Gamer92000/echo-dot-assist",
       "url": "https://github.com/Gamer92000/echo-dot-assist",
       "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiro",
-      "stars": 1580,
+      "stars": 1790,
       "lang": "C",
       "topics": [
         "assist",
@@ -2016,16 +1999,50 @@
         "music-assistant",
         "sendspin"
       ],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP",
       "matched_query": "esphome"
     },
     {
+      "full_name": "adonno/tagreader",
+      "url": "https://github.com/adonno/tagreader",
+      "desc": "Simple to build/use NFC tag reader, specially created for Home Assistant",
+      "stars": 1628,
+      "lang": "Shell",
+      "topics": [
+        "esphome",
+        "tag-reader"
+      ],
+      "pushed": "2026-12-02",
+      "archived": false,
+      "platform": "ESP",
+      "matched_query": "esphome"
+    },
+    {
+      "full_name": "ESPresense/ESPresense",
+      "url": "https://github.com/ESPresense/ESPresense",
+      "desc": "An ESP32 based node for gathering indoor positioning and transmitting to mqtt",
+      "stars": 1554,
+      "lang": "C",
+      "topics": [
+        "esp32",
+        "esp32-arduino",
+        "hacktoberfest",
+        "home-assistant",
+        "home-automation",
+        "homeassistant"
+      ],
+      "pushed": "2026-12-06",
+      "archived": false,
+      "platform": "ESP32",
+      "matched_query": "topic:mqtt+topic:esp32"
+    },
+    {
       "full_name": "tasmota/tasmotizer",
       "url": "https://github.com/tasmota/tasmotizer",
       "desc": "ESP... The time has come to... Tasmotize!",
-      "stars": 1542,
+      "stars": 1539,
       "lang": "Python",
       "topics": [
         "backup-utility",
@@ -2039,25 +2056,6 @@
       "archived": false,
       "platform": "ESP",
       "matched_query": "tasmota"
-    },
-    {
-      "full_name": "ESPresense/ESPresense",
-      "url": "https://github.com/ESPresense/ESPresense",
-      "desc": "An ESP32 based node for gathering indoor positioning and transmitting to mqtt",
-      "stars": 1512,
-      "lang": "C",
-      "topics": [
-        "esp32",
-        "esp32-arduino",
-        "hacktoberfest",
-        "home-assistant",
-        "home-automation",
-        "homeassistant"
-      ],
-      "pushed": "2026-11-30",
-      "archived": false,
-      "platform": "ESP32",
-      "matched_query": "topic:mqtt+topic:esp32"
     },
     {
       "full_name": "mysensors/MySensors",
@@ -2079,29 +2077,10 @@
       "matched_query": "topic:home-automation+topic:esp8266"
     },
     {
-      "full_name": "dmellok/tesserae",
-      "url": "https://github.com/dmellok/tesserae",
-      "desc": "E-ink dashboard companion. Compose dashboards in a browser, render server-side, and push to e-ink panels over REST or MQTT.",
-      "stars": 1336,
-      "lang": "Python",
-      "topics": [
-        "dashboard",
-        "e-ink",
-        "esp32",
-        "home-assistant",
-        "raspberry-pi",
-        "self-hosted"
-      ],
-      "pushed": "2026-11-30",
-      "archived": false,
-      "platform": "ESP32",
-      "matched_query": "home-assistant+esp32"
-    },
-    {
       "full_name": "klaasnicolaas/home-assistant-glow",
       "url": "https://github.com/klaasnicolaas/home-assistant-glow",
       "desc": "⚡ The power of energy measurements in your house",
-      "stars": 1281,
+      "stars": 1284,
       "lang": null,
       "topics": [
         "electricity",
@@ -2111,7 +2090,7 @@
         "esphome",
         "glow"
       ],
-      "pushed": "2026-11-23",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "home-assistant+esp32"
@@ -2120,7 +2099,7 @@
       "full_name": "joBr99/nspanel-lovelace-ui",
       "url": "https://github.com/joBr99/nspanel-lovelace-ui",
       "desc": "Custom Firmware for NsPanel with the design of HomeAssistant's lovelace UI in mind, works with Tasmota.",
-      "stars": 999,
+      "stars": 997,
       "lang": "TypeScript",
       "topics": [
         "appdeamon",
@@ -2130,7 +2109,7 @@
         "homeassistant",
         "iobroker"
       ],
-      "pushed": "2026-11-22",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "ESP",
       "matched_query": "tasmota"
@@ -2139,7 +2118,7 @@
       "full_name": "TasmoAdmin/TasmoAdmin",
       "url": "https://github.com/TasmoAdmin/TasmoAdmin",
       "desc": "TasmoAdmin is an administrative platform for devices flashed with Tasmota",
-      "stars": 983,
+      "stars": 984,
       "lang": "PHP",
       "topics": [
         "addon-tasmoadmin",
@@ -2149,7 +2128,7 @@
         "hacktoberfest",
         "hassio"
       ],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP",
       "matched_query": "tasmota"
@@ -2187,10 +2166,29 @@
         "sonoff",
         "tasmota"
       ],
-      "pushed": "2026-11-28",
+      "pushed": "2026-12-05",
       "archived": false,
       "platform": "ESP",
       "matched_query": "tasmota"
+    },
+    {
+      "full_name": "taligentx/dscKeybusInterface",
+      "url": "https://github.com/taligentx/dscKeybusInterface",
+      "desc": "An Arduino/esp8266/esp32 library to directly interface with DSC security systems.",
+      "stars": 619,
+      "lang": "C++",
+      "topics": [
+        "arduino",
+        "arduino-library",
+        "blynk",
+        "dsc",
+        "esp32",
+        "esp32-arduino"
+      ],
+      "pushed": "2024-04-19",
+      "archived": false,
+      "platform": "ESP8266",
+      "matched_query": "topic:home-automation+topic:esp8266"
     }
   ],
   "audio": [
@@ -2198,7 +2196,7 @@
       "full_name": "pschatzmann/ESP32-A2DP",
       "url": "https://github.com/pschatzmann/ESP32-A2DP",
       "desc": "A Simple ESP32 Bluetooth A2DP Library (to implement a Music Receiver or Sender) that supports Arduino, PlatformIO and Espressif IDF",
-      "stars": 2821,
+      "stars": 2826,
       "lang": "C++",
       "topics": [
         "a2dp-sink",
@@ -2217,7 +2215,7 @@
       "full_name": "earlephilhower/ESP8266Audio",
       "url": "https://github.com/earlephilhower/ESP8266Audio",
       "desc": "Arduino library to play MOD, WAV, FLAC, MIDI, RTTTL, OGG/Opus, MP3, and AAC files on I2S DACs or with a software emulated delta-sigma DAC on the ESP8266 and ESP32 and Pico",
-      "stars": 2416,
+      "stars": 2420,
       "lang": "C",
       "topics": [
         "aac",
@@ -2236,7 +2234,7 @@
       "full_name": "schreibfaul1/ESP32-audioI2S",
       "url": "https://github.com/schreibfaul1/ESP32-audioI2S",
       "desc": "Play mp3 files from SD via I2S",
-      "stars": 1736,
+      "stars": 1742,
       "lang": "C++",
       "topics": [
         "aac",
@@ -2246,7 +2244,7 @@
         "google-tts",
         "i2s"
       ],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "esp32+audio"
@@ -2255,7 +2253,7 @@
       "full_name": "e2002/yoradio",
       "url": "https://github.com/e2002/yoradio",
       "desc": "Web-radio based on ESP32-audioI2S library",
-      "stars": 1247,
+      "stars": 1257,
       "lang": "C++",
       "topics": [],
       "pushed": "2025-09-15",
@@ -2285,7 +2283,7 @@
       "full_name": "TMRh20/TMRpcm",
       "url": "https://github.com/TMRh20/TMRpcm",
       "desc": "Arduino library for asynchronous playback of PCM/WAV files direct from SD card. Arduino Uno,Nano,Mega etc supported",
-      "stars": 652,
+      "stars": 651,
       "lang": "C++",
       "topics": [],
       "pushed": "2025-11-29",
@@ -2297,7 +2295,7 @@
       "full_name": "karawin/Ka-Radio32",
       "url": "https://github.com/karawin/Ka-Radio32",
       "desc": "esp32 version of Ka-Radio (https://github.com/karawin/Ka-Radio) by jp Cocatrix",
-      "stars": 617,
+      "stars": 618,
       "lang": "C",
       "topics": [
         "esp32",
@@ -2316,10 +2314,10 @@
       "full_name": "sonocotta/esp32-audio-dock",
       "url": "https://github.com/sonocotta/esp32-audio-dock",
       "desc": "ESP32 Audio Developent boards: HiFi-ESP32, Loud-ESP32, Amped-ESP32, Louder-ESP32",
-      "stars": 494,
+      "stars": 497,
       "lang": "C++",
       "topics": [],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-01",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "esp32+audio"
@@ -2328,7 +2326,7 @@
       "full_name": "atomic14/esp32_audio",
       "url": "https://github.com/atomic14/esp32_audio",
       "desc": "Sample code for reading audio samples from the ESP32 ADC using I2S",
-      "stars": 471,
+      "stars": 470,
       "lang": "C++",
       "topics": [],
       "pushed": "2023-01-04",
@@ -2340,7 +2338,7 @@
       "full_name": "biologist79/ESPuino",
       "url": "https://github.com/biologist79/ESPuino",
       "desc": "RFID-controlled musicplayer powered by ESP32",
-      "stars": 448,
+      "stars": 449,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -2390,7 +2388,7 @@
       "full_name": "danilogcrf2-oss/ESP32Synth",
       "url": "https://github.com/danilogcrf2-oss/ESP32Synth",
       "desc": "Polyphonic synthesizer with up to 350 voices/channels for the ESP32 dual core family, offering high-fidelity audio (48kHz @ 32bit).",
-      "stars": 366,
+      "stars": 371,
       "lang": "C++",
       "topics": [
         "audio",
@@ -2424,10 +2422,41 @@
       "matched_query": "esp32+audio"
     },
     {
+      "full_name": "Edzelf/ESP32Radio-V2",
+      "url": "https://github.com/Edzelf/ESP32Radio-V2",
+      "desc": "New version of the well known ESP32 Radio.  Now optional I2S output!",
+      "stars": 312,
+      "lang": "C++",
+      "topics": [],
+      "pushed": "2026-02-18",
+      "archived": false,
+      "platform": "ESP32",
+      "matched_query": "esp32+i2s"
+    },
+    {
+      "full_name": "n-IA-hane/esphome-intercom",
+      "url": "https://github.com/n-IA-hane/esphome-intercom",
+      "desc": "VoIP Stack for Home Assistant and ESPHome: SIP audio/video calls, dashboard phones, ESP32 intercoms, ring groups, trunks and call routing through HA automations.",
+      "stars": 311,
+      "lang": "Python",
+      "topics": [
+        "esp32",
+        "esphome",
+        "hacs",
+        "home-assistant",
+        "home-assistant-custom-component",
+        "home-automation"
+      ],
+      "pushed": "2026-12-07",
+      "archived": false,
+      "platform": "ESP32",
+      "matched_query": "esp32+audio"
+    },
+    {
       "full_name": "ikostoski/esp32-i2s-slm",
       "url": "https://github.com/ikostoski/esp32-i2s-slm",
       "desc": "Sound Level Meter with ESP32 and I2S MEMS microphone",
-      "stars": 312,
+      "stars": 311,
       "lang": "C++",
       "topics": [
         "a-weighting",
@@ -2438,18 +2467,6 @@
         "level"
       ],
       "pushed": "2021-07-19",
-      "archived": false,
-      "platform": "ESP32",
-      "matched_query": "esp32+i2s"
-    },
-    {
-      "full_name": "Edzelf/ESP32Radio-V2",
-      "url": "https://github.com/Edzelf/ESP32Radio-V2",
-      "desc": "New version of the well known ESP32 Radio.  Now optional I2S output!",
-      "stars": 311,
-      "lang": "C++",
-      "topics": [],
-      "pushed": "2026-02-18",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "esp32+i2s"
@@ -2468,10 +2485,10 @@
         "i2s",
         "i2s-dac"
       ],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-05",
       "archived": false,
       "platform": "ESP32",
-      "matched_query": "esp32+audio"
+      "matched_query": "esp32+i2s"
     },
     {
       "full_name": "kodera2t/ESP32_OLED_webradio",
@@ -2493,7 +2510,7 @@
       "full_name": "Sukecz/esp32-birdnet-mic",
       "url": "https://github.com/Sukecz/esp32-birdnet-mic",
       "desc": "ESP32 audio streamer and standalone microSD field recorder. Stream to BirdNET-Go/Pi or record wildlife sounds offline, with browser setup and battery monitoring.",
-      "stars": 241,
+      "stars": 244,
       "lang": "C++",
       "topics": [
         "audio",
@@ -2530,7 +2547,7 @@
       "full_name": "cyberwisk/M5Cardputer_WebRadio",
       "url": "https://github.com/cyberwisk/M5Cardputer_WebRadio",
       "desc": "M5Cardputer_WebRadio",
-      "stars": 137,
+      "stars": 138,
       "lang": "C++",
       "topics": [
         "esp32",
@@ -2568,7 +2585,7 @@
       "full_name": "cifertech/Fennec",
       "url": "https://github.com/cifertech/Fennec",
       "desc": "Handheld AM / FM / SW receiver on ESP32-S3 and SI4732. SSTV, Morse, RSSI homing, and a web remote.",
-      "stars": 113,
+      "stars": 114,
       "lang": "C++",
       "topics": [
         "am-fm",
@@ -2637,7 +2654,7 @@
       "full_name": "michelep/ESP32_WebRadio",
       "url": "https://github.com/michelep/ESP32_WebRadio",
       "desc": "An Internet web radio based to ESP32",
-      "stars": 65,
+      "stars": 66,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -2663,25 +2680,6 @@
       "archived": false,
       "platform": "Arduino",
       "matched_query": "arduino+mp3+player"
-    },
-    {
-      "full_name": "enjoyneering/DFPlayer",
-      "url": "https://github.com/enjoyneering/DFPlayer",
-      "desc": "Small and fast Arduino library for DFPlayer Mini MP3 Player",
-      "stars": 62,
-      "lang": "C++",
-      "topics": [
-        "arduino",
-        "arduino-library",
-        "dfplayer",
-        "dfplayer-mini",
-        "dfplayer-mini-mp3",
-        "dfplayermini"
-      ],
-      "pushed": "2024-06-02",
-      "archived": false,
-      "platform": "Arduino",
-      "matched_query": "arduino+mp3+player"
     }
   ],
   "robotics-motors": [
@@ -2689,7 +2687,7 @@
       "full_name": "MarlinFirmware/Marlin",
       "url": "https://github.com/MarlinFirmware/Marlin",
       "desc": "Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers.  Marlin supports all common platforms.   Many commercial 3D printers come with Marlin installed.  Check with your vendor if yo",
-      "stars": 17691,
+      "stars": 17705,
       "lang": "C++",
       "topics": [
         "3d-printing",
@@ -2699,7 +2697,7 @@
         "esp32",
         "firmware"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "3D printers",
       "matched_query": "marlin+firmware"
@@ -2708,7 +2706,7 @@
       "full_name": "makerspet/oomwoo",
       "url": "https://github.com/makerspet/oomwoo",
       "desc": "Open-source vacuum robot cleaner",
-      "stars": 13272,
+      "stars": 13339,
       "lang": "Python",
       "topics": [
         "3d-printing",
@@ -2718,7 +2716,7 @@
         "esp32",
         "esp32-arduino"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "home-assistant+esp32"
@@ -2727,10 +2725,10 @@
       "full_name": "Klipper3d/klipper",
       "url": "https://github.com/Klipper3d/klipper",
       "desc": "Klipper is a 3d-printer firmware",
-      "stars": 12101,
+      "stars": 12122,
       "lang": "C",
       "topics": [],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-05",
       "archived": false,
       "platform": "3D printers",
       "matched_query": "klipper"
@@ -2739,7 +2737,7 @@
       "full_name": "ClemensElflein/OpenMower",
       "url": "https://github.com/ClemensElflein/OpenMower",
       "desc": "Let's upgrade cheap off-the-shelf robotic mowers to modern, smart RTK GPS based lawn mowing robots!",
-      "stars": 6771,
+      "stars": 6779,
       "lang": "Shell",
       "topics": [
         "arduino",
@@ -2758,7 +2756,7 @@
       "full_name": "grbl/grbl",
       "url": "https://github.com/grbl/grbl",
       "desc": "An open source, embedded, high performance g-code-parser and CNC milling controller written in optimized C that will run on a straight Arduino",
-      "stars": 6338,
+      "stars": 6344,
       "lang": "C",
       "topics": [],
       "pushed": "2024-06-02",
@@ -2770,7 +2768,7 @@
       "full_name": "PetoiCamp/OpenCat-Quadruped-Robot",
       "url": "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
       "desc": "An open source quadruped robot pet framework for developing Boston Dynamics-style four-legged robots that are perfect for STEM, coding & robotics education, IoT robotics applications, AI-enhanced robotics application ser",
-      "stars": 5598,
+      "stars": 5618,
       "lang": "C++",
       "topics": [
         "ai",
@@ -2789,7 +2787,7 @@
       "full_name": "dorianborian/sesame-robot",
       "url": "https://github.com/dorianborian/sesame-robot",
       "desc": "An open and affordable mini quadruped robot based on ESP32.",
-      "stars": 5198,
+      "stars": 5250,
       "lang": "C",
       "topics": [
         "hardware",
@@ -2805,7 +2803,7 @@
       "full_name": "dw-0/kiauh",
       "url": "https://github.com/dw-0/kiauh",
       "desc": "Klipper Installation And Update Helper",
-      "stars": 4610,
+      "stars": 4616,
       "lang": "Python",
       "topics": [
         "3d-printing",
@@ -2824,7 +2822,7 @@
       "full_name": "ob-f/OpenBot",
       "url": "https://github.com/ob-f/OpenBot",
       "desc": "OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotic",
-      "stars": 3796,
+      "stars": 3876,
       "lang": "Swift",
       "topics": [
         "android",
@@ -2834,7 +2832,7 @@
         "openbot",
         "research"
       ],
-      "pushed": "2026-11-18",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "Arduino",
       "matched_query": "arduino+robot"
@@ -2843,7 +2841,7 @@
       "full_name": "simplefoc/Arduino-FOC",
       "url": "https://github.com/simplefoc/Arduino-FOC",
       "desc": "Arduino FOC for BLDC and Stepper motors - Arduino Based Field Oriented Control Algorithm Library",
-      "stars": 3128,
+      "stars": 3141,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -2862,7 +2860,7 @@
       "full_name": "cncjs/cncjs",
       "url": "https://github.com/cncjs/cncjs",
       "desc": "A web-based interface for CNC milling controller running Grbl, Marlin, Smoothieware, or TinyG.",
-      "stars": 2671,
+      "stars": 2676,
       "lang": "JavaScript",
       "topics": [
         "cnc",
@@ -2872,16 +2870,35 @@
         "gcode",
         "grbl"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "Arduino",
       "matched_query": "grbl+cnc"
     },
     {
+      "full_name": "okalachev/flix",
+      "url": "https://github.com/okalachev/flix",
+      "desc": "Making an ESP32-based quadcopter from scratch",
+      "stars": 2591,
+      "lang": "C++",
+      "topics": [
+        "arduino",
+        "autopilot",
+        "control-theory",
+        "drone",
+        "esp32",
+        "flight-control"
+      ],
+      "pushed": "2026-12-03",
+      "archived": false,
+      "platform": "ESP32",
+      "matched_query": "drone+esp32"
+    },
+    {
       "full_name": "EtteGit/EnragedRabbitProject",
       "url": "https://github.com/EtteGit/EnragedRabbitProject",
       "desc": "",
-      "stars": 2585,
+      "stars": 2584,
       "lang": "Python",
       "topics": [
         "carrot-feeder",
@@ -2897,29 +2914,10 @@
       "matched_query": "klipper"
     },
     {
-      "full_name": "okalachev/flix",
-      "url": "https://github.com/okalachev/flix",
-      "desc": "Making an ESP32-based quadcopter from scratch",
-      "stars": 2572,
-      "lang": "C++",
-      "topics": [
-        "arduino",
-        "autopilot",
-        "control-theory",
-        "drone",
-        "esp32",
-        "flight-control"
-      ],
-      "pushed": "2026-11-30",
-      "archived": false,
-      "platform": "ESP32",
-      "matched_query": "drone+esp32"
-    },
-    {
       "full_name": "espressif/esp-drone",
       "url": "https://github.com/espressif/esp-drone",
       "desc": "Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.",
-      "stars": 2338,
+      "stars": 2351,
       "lang": "C",
       "topics": [
         "drone",
@@ -2932,10 +2930,25 @@
       "matched_query": "drone+esp32"
     },
     {
+      "full_name": "MarlinFirmware/Configurations",
+      "url": "https://github.com/MarlinFirmware/Configurations",
+      "desc": "Configurations for Marlin Firmware",
+      "stars": 2295,
+      "lang": "C",
+      "topics": [
+        "3d-printing",
+        "c-plus-plus"
+      ],
+      "pushed": "2026-12-07",
+      "archived": false,
+      "platform": "3D printers",
+      "matched_query": "marlin+firmware"
+    },
+    {
       "full_name": "winder/Universal-G-Code-Sender",
       "url": "https://github.com/winder/Universal-G-Code-Sender",
       "desc": "A cross-platform G-Code sender for GRBL, Smoothieware, TinyG and G2core.",
-      "stars": 2292,
+      "stars": 2294,
       "lang": "Java",
       "topics": [
         "cnc",
@@ -2945,31 +2958,16 @@
         "gcode-parser",
         "gcode-sender"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-05",
       "archived": false,
       "platform": "Arduino",
       "matched_query": "grbl+cnc"
     },
     {
-      "full_name": "MarlinFirmware/Configurations",
-      "url": "https://github.com/MarlinFirmware/Configurations",
-      "desc": "Configurations for Marlin Firmware",
-      "stars": 2289,
-      "lang": "C",
-      "topics": [
-        "3d-printing",
-        "c-plus-plus"
-      ],
-      "pushed": "2026-11-29",
-      "archived": false,
-      "platform": "3D printers",
-      "matched_query": "marlin+firmware"
-    },
-    {
       "full_name": "mainsail-crew/mainsail",
       "url": "https://github.com/mainsail-crew/mainsail",
       "desc": "Mainsail is the popular web interface for managing and controlling 3D printers with Klipper.",
-      "stars": 2255,
+      "stars": 2258,
       "lang": "Vue",
       "topics": [
         "3d-printing",
@@ -2979,7 +2977,7 @@
         "mainsail",
         "moonraker"
       ],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-05",
       "archived": false,
       "platform": "3D printers",
       "matched_query": "klipper"
@@ -2988,7 +2986,7 @@
       "full_name": "kyleisah/Klipper-Adaptive-Meshing-Purging",
       "url": "https://github.com/kyleisah/Klipper-Adaptive-Meshing-Purging",
       "desc": "A unique leveling solution for Klipper-enabled 3D printers!",
-      "stars": 2231,
+      "stars": 2232,
       "lang": null,
       "topics": [],
       "pushed": "2026-09-14",
@@ -3000,7 +2998,7 @@
       "full_name": "LuwuDynamics/xgoduck_hardware",
       "url": "https://github.com/LuwuDynamics/xgoduck_hardware",
       "desc": "Build your own robot duck. XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, adapted from Pollen Robotics' Microduck. Includes mechanical models, PCB designs, a BOM, and an assembly guide. Build it",
-      "stars": 2070,
+      "stars": 2123,
       "lang": "Game Maker Language",
       "topics": [
         "3d-printing",
@@ -3029,7 +3027,7 @@
         "esp8266",
         "esp8285"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "Arduino",
       "matched_query": "grbl+cnc"
@@ -3038,7 +3036,7 @@
       "full_name": "bdring/Grbl_Esp32",
       "url": "https://github.com/bdring/Grbl_Esp32",
       "desc": "A port of Grbl CNC Firmware for ESP32",
-      "stars": 1989,
+      "stars": 1988,
       "lang": "nesC",
       "topics": [
         "cnc",
@@ -3055,7 +3053,7 @@
       "full_name": "TheSpaghettiDetective/obico-server",
       "url": "https://github.com/TheSpaghettiDetective/obico-server",
       "desc": "Open-source AI failure detection and remote monitoring for 3D printers running OctoPrint or Klipper. Self-host it on your own computer.",
-      "stars": 1937,
+      "stars": 1944,
       "lang": "Python",
       "topics": [
         "3d-printer",
@@ -3065,7 +3063,7 @@
         "docker",
         "failure-detection"
       ],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "3D printers",
       "matched_query": "klipper"
@@ -3074,7 +3072,7 @@
       "full_name": "stack-chan/stack-chan",
       "url": "https://github.com/stack-chan/stack-chan",
       "desc": "A JavaScript-driven M5Stack-embedded super-kawaii robot.",
-      "stars": 1915,
+      "stars": 1929,
       "lang": "TypeScript",
       "topics": [
         "chatgpt",
@@ -3084,7 +3082,7 @@
         "javascript",
         "kawaii"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "esp32+robot"
@@ -3093,7 +3091,7 @@
       "full_name": "Skythinker616/foc-wheel-legged-robot",
       "url": "https://github.com/Skythinker616/foc-wheel-legged-robot",
       "desc": "Open source materials for a novel structured legged robot, including mechanical design, electronic design, algorithm simulation, and software development.   |   一个新型结构的轮腿机器人开源资料，包含机械设计、电子设计、算法仿真、软件开发等材料",
-      "stars": 1873,
+      "stars": 1882,
       "lang": "C",
       "topics": [
         "android",
@@ -3112,7 +3110,7 @@
       "full_name": "fluidd-core/fluidd",
       "url": "https://github.com/fluidd-core/fluidd",
       "desc": "Fluidd, the klipper UI.",
-      "stars": 1854,
+      "stars": 1858,
       "lang": "Vue",
       "topics": [
         "3d-printing",
@@ -3122,7 +3120,7 @@
         "moonraker",
         "voron"
       ],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "3D printers",
       "matched_query": "klipper"
@@ -3134,7 +3132,7 @@
       "stars": 1765,
       "lang": "Python",
       "topics": [],
-      "pushed": "2026-11-10",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "Arduino",
       "matched_query": "grbl+cnc"
@@ -3145,7 +3143,7 @@
       "full_name": "littlefs-project/littlefs",
       "url": "https://github.com/littlefs-project/littlefs",
       "desc": "A little fail-safe filesystem designed for microcontrollers",
-      "stars": 7038,
+      "stars": 7044,
       "lang": "C",
       "topics": [
         "embedded",
@@ -3161,7 +3159,7 @@
       "full_name": "thelastoutpostworkshop/ESPConnect",
       "url": "https://github.com/thelastoutpostworkshop/ESPConnect",
       "desc": "Zero-installation web application that lets you explore, back up, and manage your ESP32… right from your browser",
-      "stars": 2208,
+      "stars": 2214,
       "lang": "TypeScript",
       "topics": [
         "backup",
@@ -3199,7 +3197,7 @@
       "full_name": "earlephilhower/arduino-littlefs-upload",
       "url": "https://github.com/earlephilhower/arduino-littlefs-upload",
       "desc": "Build and uploads LittleFS filesystems for the Arduino-Pico RP2040, RP2350, ESP8266, and ESP32 cores under Arduino IDE 2.2.1 or higher",
-      "stars": 398,
+      "stars": 401,
       "lang": "TypeScript",
       "topics": [
         "arduino",
@@ -3240,7 +3238,26 @@
         "filesystem",
         "littlefs"
       ],
-      "pushed": "2026-11-23",
+      "pushed": "2026-12-01",
+      "archived": false,
+      "platform": "ESP",
+      "matched_query": "littlefs"
+    },
+    {
+      "full_name": "smirnovpallavi/soundtoys-little-plate",
+      "url": "https://github.com/smirnovpallavi/soundtoys-little-plate",
+      "desc": "Soundtoys Little Plate for Windows 10/11. Adds warm plate reverb to vocals, drums and synths with adjustable decay and mix controls, letting you shape ambience on individual tracks or full mixes inside your DAW.",
+      "stars": 325,
+      "lang": "Rust",
+      "topics": [
+        "little",
+        "little-endian",
+        "little-lemon",
+        "little-snitch",
+        "littlefs",
+        "littlelink"
+      ],
+      "pushed": "2026-11-28",
       "archived": false,
       "platform": "ESP",
       "matched_query": "littlefs"
@@ -3261,7 +3278,7 @@
       "full_name": "littlefs-project/littlefs-fuse",
       "url": "https://github.com/littlefs-project/littlefs-fuse",
       "desc": "A FUSE wrapper that puts the littlefs in user-space",
-      "stars": 225,
+      "stars": 227,
       "lang": "C",
       "topics": [
         "fuse"
@@ -3279,25 +3296,6 @@
       "lang": "C",
       "topics": [],
       "pushed": "2023-03-31",
-      "archived": false,
-      "platform": "ESP",
-      "matched_query": "littlefs"
-    },
-    {
-      "full_name": "xreef/SimpleFTPServer",
-      "url": "https://github.com/xreef/SimpleFTPServer",
-      "desc": "A simple FTP server for Arduino, ArduinoSAMD WiFiNINA, esp8266, esp32, stm32 and Raspberry Pi Pico W",
-      "stars": 181,
-      "lang": "C++",
-      "topics": [
-        "arduino",
-        "esp32",
-        "esp8266",
-        "ethernet",
-        "fat",
-        "ftp"
-      ],
-      "pushed": "2026-11-05",
       "archived": false,
       "platform": "ESP",
       "matched_query": "littlefs"
@@ -3332,7 +3330,7 @@
       "full_name": "futureshocked/KLP-5e-ESP32-sensor-board",
       "url": "https://github.com/futureshocked/KLP-5e-ESP32-sensor-board",
       "desc": "This project involves the design and development of a custom PCB for an IoT application powered by the ESP32-C3-02 SoC. The board includes integrated power management features using the TP4056 Li-ion battery charger IC, ",
-      "stars": 126,
+      "stars": 127,
       "lang": "C++",
       "topics": [],
       "pushed": "2026-08-10",
@@ -3387,7 +3385,7 @@
       "full_name": "artkeller/ESP32Features",
       "url": "https://github.com/artkeller/ESP32Features",
       "desc": "Datasheet-derived comparison of all 14 ESP32 SoC variants (ESP32 → S31): specs, deep sleep, security/PQC readiness, and reasoned multi-chip combinations. Community-maintained, not affiliated with Espressif.",
-      "stars": 59,
+      "stars": 60,
       "lang": "Python",
       "topics": [
         "bsi",
@@ -3406,7 +3404,7 @@
       "full_name": "LucaPizzorno/esphome-touch-remote",
       "url": "https://github.com/LucaPizzorno/esphome-touch-remote",
       "desc": "Modular battery-powered touch remote for Home Assistant, built with ESPHome and LVGL on a Freenove ESP32-S3 2.8\" display. Pick your pages (lights, LED, Apple TV, appliances, power) and add as many entities as you like. D",
-      "stars": 50,
+      "stars": 51,
       "lang": null,
       "topics": [],
       "pushed": "2026-11-13",
@@ -3418,7 +3416,7 @@
       "full_name": "HwzLoveDz/AXP173-PMIC",
       "url": "https://github.com/HwzLoveDz/AXP173-PMIC",
       "desc": "AXP173 Power management IC（AXP173电源管理芯片）",
-      "stars": 49,
+      "stars": 50,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -3493,7 +3491,7 @@
       "full_name": "rednblkx/HomeKey-ESP32",
       "url": "https://github.com/rednblkx/HomeKey-ESP32",
       "desc": "ESP32 HomeKit Lock with support for Apple Home Key (reverse-engineered)",
-      "stars": 1129,
+      "stars": 1133,
       "lang": "C++",
       "topics": [
         "apple",
@@ -3512,7 +3510,7 @@
       "full_name": "ayushsharma82/ElegantOTA",
       "url": "https://github.com/ayushsharma82/ElegantOTA",
       "desc": "The original over-the-air update library for wireless microcontrollers (since 2019).",
-      "stars": 1026,
+      "stars": 1028,
       "lang": "C++",
       "topics": [
         "air",
@@ -3531,7 +3529,7 @@
       "full_name": "krauseler/muxcard",
       "url": "https://github.com/krauseler/muxcard",
       "desc": "A literal credit-card sized computer with E-Paper display,  ESP32 and NFC.",
-      "stars": 1016,
+      "stars": 1021,
       "lang": null,
       "topics": [
         "arduino",
@@ -3550,7 +3548,7 @@
       "full_name": "lukeswitz/AntiHunter",
       "url": "https://github.com/lukeswitz/AntiHunter",
       "desc": "AntiHunter Perimeter Defense Systems",
-      "stars": 741,
+      "stars": 744,
       "lang": "C++",
       "topics": [
         "detection",
@@ -3559,7 +3557,7 @@
         "privacy",
         "security"
       ],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "esp32+security"
@@ -3568,7 +3566,7 @@
       "full_name": "polhenarejos/pico-hsm",
       "url": "https://github.com/polhenarejos/pico-hsm",
       "desc": "Hardware Security Module (HSM) for Raspberry Pico and ESP32",
-      "stars": 597,
+      "stars": 600,
       "lang": "C",
       "topics": [
         "cryptography",
@@ -3622,7 +3620,7 @@
       "full_name": "scottchiefbaker/ESP-WebOTA",
       "url": "https://github.com/scottchiefbaker/ESP-WebOTA",
       "desc": "Simple web based Over-the-Air (OTA) updates for ESP based projects",
-      "stars": 442,
+      "stars": 443,
       "lang": "C++",
       "topics": [
         "arduino-library",
@@ -3703,7 +3701,7 @@
       "full_name": "MatthewKuKanich/ChimeraBLE",
       "url": "https://github.com/MatthewKuKanich/ChimeraBLE",
       "desc": "Advanced BLE security & reverse-engineering tool for ESP32: scan, GATT dump, HID decode, clone/emulate, foxhunt, and MITM - via serial CLI or Cardputer UI.",
-      "stars": 288,
+      "stars": 294,
       "lang": "C++",
       "topics": [],
       "pushed": "2026-07-07",
@@ -3734,7 +3732,7 @@
       "full_name": "7wp81x/NRSuite-Android",
       "url": "https://github.com/7wp81x/NRSuite-Android",
       "desc": "Turns an Android phone and supported ESP32 board into a portable, no-root wireless security research toolkit.",
-      "stars": 253,
+      "stars": 261,
       "lang": "Kotlin",
       "topics": [
         "7wp81x",
@@ -3744,7 +3742,7 @@
         "deauth",
         "deauthentication-attack"
       ],
-      "pushed": "2026-11-28",
+      "pushed": "2026-12-02",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "esp32+security"
@@ -3753,7 +3751,7 @@
       "full_name": "ElectronicCats/HunterCatNFC",
       "url": "https://github.com/ElectronicCats/HunterCatNFC",
       "desc": "The Hunter Cat NFC is the latest security tool for contactless (Near Field Communication) used in access control, identification and bank cards. Specially created to identify NFC readers and sniffing tools, with this too",
-      "stars": 237,
+      "stars": 238,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -3772,10 +3770,29 @@
       "full_name": "giovi321/smalltv-mod",
       "url": "https://github.com/giovi321/smalltv-mod",
       "desc": "Custom firmware for the GeekMagic SmallTV that replaces the stock apps with five modes: a stock/crypto ticker, a Claude usage meter, a live plane radar, a Home Assistant driven display and a clock with themes. Also, you ",
-      "stars": 193,
+      "stars": 203,
       "lang": "C++",
       "topics": [],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-07",
+      "archived": false,
+      "platform": "ESP32",
+      "matched_query": "ota+update+esp32"
+    },
+    {
+      "full_name": "maverick1982/esp32-nut",
+      "url": "https://github.com/maverick1982/esp32-nut",
+      "desc": "A standalone Network UPS Tools (NUT) server for ESP32-S3: connects USB HID UPS units (APC, Eaton, CyberPower, Powercom, EcoFlow…) and serves them over Wi-Fi to Home Assistant, NAS and any NUT client. Web UI, OTA updates,",
+      "stars": 191,
+      "lang": "C",
+      "topics": [
+        "esp32",
+        "esp32-s3",
+        "firmware",
+        "home-assistant",
+        "home-assistant-integration",
+        "homeassistant"
+      ],
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "ota+update+esp32"
@@ -3800,29 +3817,10 @@
       "matched_query": "nfc+arduino"
     },
     {
-      "full_name": "maverick1982/esp32-nut",
-      "url": "https://github.com/maverick1982/esp32-nut",
-      "desc": "A standalone Network UPS Tools (NUT) server for ESP32-S3: connects USB HID UPS units (APC, Eaton, CyberPower, Powercom, EcoFlow…) and serves them over Wi-Fi to Home Assistant, NAS and any NUT client. Web UI, OTA updates,",
-      "stars": 179,
-      "lang": "C",
-      "topics": [
-        "esp32",
-        "esp32-s3",
-        "firmware",
-        "home-assistant",
-        "home-assistant-integration",
-        "homeassistant"
-      ],
-      "pushed": "2026-11-29",
-      "archived": false,
-      "platform": "ESP32",
-      "matched_query": "ota+update+esp32"
-    },
-    {
       "full_name": "LuwuDynamics/rig_omni",
       "url": "https://github.com/LuwuDynamics/rig_omni",
       "desc": "Open-source ESP32-S3 robot firmware supporting multiple forms (Puppy & Hover). Features voice AI, EAF emotion animation, IMU balance control, MCP remote tools, OTA updates, and a 240×240 round LCD.",
-      "stars": 178,
+      "stars": 179,
       "lang": "C++",
       "topics": [],
       "pushed": "2026-10-01",
@@ -3862,6 +3860,25 @@
       "matched_query": "nfc+arduino"
     },
     {
+      "full_name": "agharsallah/esp-labs",
+      "url": "https://github.com/agharsallah/esp-labs",
+      "desc": "ESP32-S3 learning labs: standalone PlatformIO projects covering display, Wi-Fi, RFID/NFC and Bluetooth LE, with shared kit libraries, host tests and companion apps.",
+      "stars": 77,
+      "lang": "C++",
+      "topics": [
+        "arduino",
+        "ble",
+        "bluetooth-low-energy",
+        "embedded",
+        "esp32",
+        "esp32-s3"
+      ],
+      "pushed": "2026-10-30",
+      "archived": false,
+      "platform": "Arduino",
+      "matched_query": "nfc+arduino"
+    },
+    {
       "full_name": "abderraouf-adjal/ArduinoSpritzCipher",
       "url": "https://github.com/abderraouf-adjal/ArduinoSpritzCipher",
       "desc": "Spritz encryption system portable C library, CSPRNG, cryptographic hash and MAC functions, symmetric-key data encryption, and general-purpose functions.  It's also an Arduino library.",
@@ -3879,25 +3896,6 @@
       "archived": false,
       "platform": "Arduino",
       "matched_query": "arduino+encryption+library"
-    },
-    {
-      "full_name": "agharsallah/esp-labs",
-      "url": "https://github.com/agharsallah/esp-labs",
-      "desc": "ESP32-S3 learning labs: standalone PlatformIO projects covering display, Wi-Fi, RFID/NFC and Bluetooth LE, with shared kit libraries, host tests and companion apps.",
-      "stars": 73,
-      "lang": "C++",
-      "topics": [
-        "arduino",
-        "ble",
-        "bluetooth-low-energy",
-        "embedded",
-        "esp32",
-        "esp32-s3"
-      ],
-      "pushed": "2026-10-30",
-      "archived": false,
-      "platform": "Arduino",
-      "matched_query": "nfc+arduino"
     },
     {
       "full_name": "esp-rs/mbedtls-rs",
@@ -3922,12 +3920,12 @@
       "full_name": "adafruit/Adafruit-GFX-Library",
       "url": "https://github.com/adafruit/Adafruit-GFX-Library",
       "desc": "Adafruit GFX graphics core Arduino library, this is the 'core' class that all our other graphics libraries derive from",
-      "stars": 2886,
+      "stars": 2888,
       "lang": "C",
       "topics": [
         "arduino-library"
       ],
-      "pushed": "2026-11-23",
+      "pushed": "2026-12-03",
       "archived": false,
       "platform": "Arduino",
       "matched_query": "arduino+graphics+library"
@@ -3936,7 +3934,7 @@
       "full_name": "lemmingDev/ESP32-BLE-Gamepad",
       "url": "https://github.com/lemmingDev/ESP32-BLE-Gamepad",
       "desc": "Bluetooth LE Gamepad library for the ESP32",
-      "stars": 1620,
+      "stars": 1622,
       "lang": "C++",
       "topics": [],
       "pushed": "2026-11-28",
@@ -3948,7 +3946,7 @@
       "full_name": "ducalex/retro-go",
       "url": "https://github.com/ducalex/retro-go",
       "desc": "Retro emulation for the ODROID-GO and other ESP32 devices",
-      "stars": 1450,
+      "stars": 1461,
       "lang": "C",
       "topics": [
         "doom",
@@ -3967,10 +3965,10 @@
       "full_name": "mikroverk/esp32sim",
       "url": "https://github.com/mikroverk/esp32sim",
       "desc": "Open-source ESP32 emulator. Run real firmware locally or in your browser — no hardware, no cloud, no subscription.",
-      "stars": 1324,
+      "stars": 1354,
       "lang": "Rust",
       "topics": [],
-      "pushed": "2026-11-28",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "esp32+emulator"
@@ -3991,7 +3989,7 @@
       "full_name": "rossumur/esp_8_bit",
       "url": "https://github.com/rossumur/esp_8_bit",
       "desc": "Atari 8 bit computers, NES and SMS game consoles on your TV with nothing more than a ESP32 and a sense of nostalgia",
-      "stars": 1212,
+      "stars": 1213,
       "lang": "C",
       "topics": [],
       "pushed": "2023-02-17",
@@ -4003,7 +4001,7 @@
       "full_name": "hchunhui/tiny386",
       "url": "https://github.com/hchunhui/tiny386",
       "desc": "tiny 386 PC emulator; running win9x on esp32",
-      "stars": 771,
+      "stars": 775,
       "lang": "C",
       "topics": [
         "emulator",
@@ -4014,6 +4012,25 @@
       "archived": false,
       "platform": "ESP32",
       "matched_query": "esp32+emulator"
+    },
+    {
+      "full_name": "NuoRan/GameScrcpy",
+      "url": "https://github.com/NuoRan/GameScrcpy",
+      "desc": "在 Windows 上用键盘、鼠标和手柄玩安卓手机游戏：低延迟投屏、键位映射、蓝图与 TypeScript 逻辑。Play Android games on Windows with a keyboard, a mouse and a gamepad.",
+      "stars": 763,
+      "lang": "C++",
+      "topics": [
+        "android",
+        "android-mirroring",
+        "cpp20",
+        "esp32",
+        "gamepad",
+        "keymapping"
+      ],
+      "pushed": "2026-11-30",
+      "archived": false,
+      "platform": "ESP32",
+      "matched_query": "esp32+game"
     },
     {
       "full_name": "retro-esp32/RetroESP32",
@@ -4035,29 +4052,10 @@
       "matched_query": "esp32+emulator"
     },
     {
-      "full_name": "NuoRan/GameScrcpy",
-      "url": "https://github.com/NuoRan/GameScrcpy",
-      "desc": "在 Windows 上用键盘、鼠标和手柄玩安卓手机游戏：低延迟投屏、键位映射、蓝图与 TypeScript 逻辑。Play Android games on Windows with a keyboard, a mouse and a gamepad.",
-      "stars": 707,
-      "lang": "C++",
-      "topics": [
-        "android",
-        "android-mirroring",
-        "cpp20",
-        "esp32",
-        "gamepad",
-        "keymapping"
-      ],
-      "pushed": "2026-11-30",
-      "archived": false,
-      "platform": "ESP32",
-      "matched_query": "esp32+game"
-    },
-    {
       "full_name": "lcgamboa/picsimlab",
       "url": "https://github.com/lcgamboa/picsimlab",
       "desc": "PICSimLab - Programmable IC Simulator Laboratory ⚠️ Please note: The official distribution of the PICSimLab simulator binaries is available on github.com and SourceForge.net. Be cautious of unofficial sites, such as pics",
-      "stars": 696,
+      "stars": 700,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -4067,7 +4065,7 @@
         "esp32",
         "esp32c3"
       ],
-      "pushed": "2026-11-22",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "ESP32",
       "matched_query": "esp32+emulator"
@@ -4088,7 +4086,7 @@
       "full_name": "Shim06/Anemoia-ESP32",
       "url": "https://github.com/Shim06/Anemoia-ESP32",
       "desc": "A performant NES emulator for the ESP32",
-      "stars": 633,
+      "stars": 635,
       "lang": "C++",
       "topics": [
         "cpp",
@@ -4126,7 +4124,7 @@
       "full_name": "cifertech/TamaFi",
       "url": "https://github.com/cifertech/TamaFi",
       "desc": "TamaFi is an open-source, WiFi-enabled virtual pet project built with an ESP32-s3",
-      "stars": 496,
+      "stars": 501,
       "lang": "C",
       "topics": [
         "bluetooth",
@@ -4157,7 +4155,7 @@
       "full_name": "r00li/CarCluster",
       "url": "https://github.com/r00li/CarCluster",
       "desc": "Control car instrument clusters from your computer for gaming or other purposes using ESP32",
-      "stars": 290,
+      "stars": 292,
       "lang": "C",
       "topics": [],
       "pushed": "2026-10-23",
@@ -4200,7 +4198,7 @@
       "full_name": "lualiliu/esp32-gameboy",
       "url": "https://github.com/lualiliu/esp32-gameboy",
       "desc": "ESP32 Gameboy emulation based on Arduino",
-      "stars": 248,
+      "stars": 249,
       "lang": "C",
       "topics": [],
       "pushed": "2025-12-15",
@@ -4212,7 +4210,7 @@
       "full_name": "drhelius/arduinogameboy",
       "url": "https://github.com/drhelius/arduinogameboy",
       "desc": "Arduino based Game Boy cartridge reader and writer. It can dump ROM and RAM to SD card.",
-      "stars": 171,
+      "stars": 172,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -4270,7 +4268,7 @@
       "full_name": "mfactory-osaka/ESPTimeCast",
       "url": "https://github.com/mfactory-osaka/ESPTimeCast",
       "desc": "ESPTimeCast™ is a sleek, WiFi-connected LED matrix clock and weather display built on ESP8266/ESP32 and MAX7219. It combines real-time NTP time sync, live OpenWeatherMap updates, and a modern web-based configuration inte",
-      "stars": 1576,
+      "stars": 1578,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -4308,7 +4306,7 @@
       "full_name": "meteostat/meteostat",
       "url": "https://github.com/meteostat/meteostat",
       "desc": "Access and analyze historical weather and climate data with Python.",
-      "stars": 667,
+      "stars": 668,
       "lang": "Python",
       "topics": [
         "climate",
@@ -4318,7 +4316,7 @@
         "meteostat",
         "open-data"
       ],
-      "pushed": "2026-11-11",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "Cross-platform",
       "matched_query": "topic:weather-station"
@@ -4364,7 +4362,7 @@
       "full_name": "earthobservations/wetterdienst",
       "url": "https://github.com/earthobservations/wetterdienst",
       "desc": "Open weather data for humans.",
-      "stars": 457,
+      "stars": 456,
       "lang": "Python",
       "topics": [
         "aemet",
@@ -4374,7 +4372,7 @@
         "eccc",
         "hydrology"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "Cross-platform",
       "matched_query": "topic:weather-station"
@@ -4429,7 +4427,7 @@
         "skin",
         "theme"
       ],
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-30",
       "archived": false,
       "platform": "Cross-platform",
       "matched_query": "topic:weather-station"
@@ -4459,22 +4457,10 @@
       "matched_query": "weather+station+esp8266"
     },
     {
-      "full_name": "TheAustrian/Wemos-D1-Mini-BME280-Weather-Station",
-      "url": "https://github.com/TheAustrian/Wemos-D1-Mini-BME280-Weather-Station",
-      "desc": "Simple Weather Station Code using an ESP8266 and a BME280 sensor. Data is handled via PHP and stored in a MySQL database",
-      "stars": 161,
-      "lang": "JavaScript",
-      "topics": [],
-      "pushed": "2018-12-30",
-      "archived": false,
-      "platform": "ESP8266",
-      "matched_query": "weather+station+esp8266"
-    },
-    {
       "full_name": "byte4geek/weatherstation",
       "url": "https://github.com/byte4geek/weatherstation",
       "desc": "A feature-rich, high-precision ESP8266-based Smart Weather Station with a modern responsive Web Dashboard, dynamic sensor detection, customizable moving-average filters, Home Assistant MQTT Auto-Discovery, full backup/re",
-      "stars": 159,
+      "stars": 162,
       "lang": "C++",
       "topics": [
         "arduino",
@@ -4485,6 +4471,18 @@
         "nodemcu"
       ],
       "pushed": "2026-11-06",
+      "archived": false,
+      "platform": "ESP8266",
+      "matched_query": "weather+station+esp8266"
+    },
+    {
+      "full_name": "TheAustrian/Wemos-D1-Mini-BME280-Weather-Station",
+      "url": "https://github.com/TheAustrian/Wemos-D1-Mini-BME280-Weather-Station",
+      "desc": "Simple Weather Station Code using an ESP8266 and a BME280 sensor. Data is handled via PHP and stored in a MySQL database",
+      "stars": 161,
+      "lang": "JavaScript",
+      "topics": [],
+      "pushed": "2018-12-30",
       "archived": false,
       "platform": "ESP8266",
       "matched_query": "weather+station+esp8266"
@@ -4549,7 +4547,7 @@
       "full_name": "HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve",
       "url": "https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280-Elgato-Eve",
       "desc": "ESP8266 based  HomeKit Weather Station using Bosch BME280 temperature, humidity, barometric pressure sensor🔥 🌡",
-      "stars": 73,
+      "stars": 72,
       "lang": null,
       "topics": [
         "esp-homekit",
@@ -4708,7 +4706,7 @@
       "full_name": "nhivp/Awesome-Embedded",
       "url": "https://github.com/nhivp/Awesome-Embedded",
       "desc": "A curated list of awesome embedded programming.",
-      "stars": 9381,
+      "stars": 9397,
       "lang": null,
       "topics": [
         "ai",
@@ -4727,7 +4725,7 @@
       "full_name": "rust-embedded/awesome-embedded-rust",
       "url": "https://github.com/rust-embedded/awesome-embedded-rust",
       "desc": "Curated list of resources for Embedded and Low-level development in the Rust programming language",
-      "stars": 8218,
+      "stars": 8223,
       "lang": null,
       "topics": [
         "awesome",
@@ -4746,7 +4744,7 @@
       "full_name": "alphaSeclab/awesome-reverse-engineering",
       "url": "https://github.com/alphaSeclab/awesome-reverse-engineering",
       "desc": "Reverse Engineering Resources About All Platforms(Windows/Linux/macOS/Android/iOS/IoT) And Every Aspect! (More than 3500 open source tools and 2300 posts&videos)",
-      "stars": 5236,
+      "stars": 5245,
       "lang": null,
       "topics": [
         "android-security",
@@ -4765,7 +4763,7 @@
       "full_name": "phodal/awesome-iot",
       "url": "https://github.com/phodal/awesome-iot",
       "desc": "Awesome IoT. A collaborative list of great resources about IoT Framework, Library,  OS, Platform",
-      "stars": 4637,
+      "stars": 4638,
       "lang": "Python",
       "topics": [
         "awesome-iot",
@@ -4775,7 +4773,7 @@
         "iot-application",
         "iot-cloud"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "meta",
       "matched_query": "awesome+iot"
@@ -4784,7 +4782,7 @@
       "full_name": "HQarroum/awesome-iot",
       "url": "https://github.com/HQarroum/awesome-iot",
       "desc": "🤖 A curated list of awesome Internet of Things projects and resources.",
-      "stars": 4581,
+      "stars": 4585,
       "lang": null,
       "topics": [
         "awesome",
@@ -4794,7 +4792,7 @@
         "hardware",
         "internet-of-things"
       ],
-      "pushed": "2026-11-21",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "meta",
       "matched_query": "awesome+iot"
@@ -4803,7 +4801,7 @@
       "full_name": "iDoka/awesome-canbus",
       "url": "https://github.com/iDoka/awesome-canbus",
       "desc": ":articulated_lorry: Awesome CAN bus tools, hardware and resources for Cyber Security Researchers, Reverse Engineers, and Automotive Electronics Enthusiasts.",
-      "stars": 3592,
+      "stars": 3611,
       "lang": null,
       "topics": [
         "automotive",
@@ -4822,7 +4820,7 @@
       "full_name": "fkie-cad/awesome-embedded-and-iot-security",
       "url": "https://github.com/fkie-cad/awesome-embedded-and-iot-security",
       "desc": "A curated list of awesome embedded and IoT security resources.",
-      "stars": 2544,
+      "stars": 2551,
       "lang": null,
       "topics": [
         "awesome",
@@ -4841,7 +4839,7 @@
       "full_name": "nebgnahz/awesome-iot-hacks",
       "url": "https://github.com/nebgnahz/awesome-iot-hacks",
       "desc": "A Collection of Hacks in IoT Space so that we can address them (hopefully).",
-      "stars": 2450,
+      "stars": 2451,
       "lang": null,
       "topics": [
         "awesome",
@@ -4855,22 +4853,10 @@
       "matched_query": "awesome+iot"
     },
     {
-      "full_name": "esp-rs/awesome-esp-rust",
-      "url": "https://github.com/esp-rs/awesome-esp-rust",
-      "desc": "Curated list of resources for ESP32 development in the Rust programming language",
-      "stars": 1709,
-      "lang": null,
-      "topics": [],
-      "pushed": "2026-09-14",
-      "archived": false,
-      "platform": "meta",
-      "matched_query": "awesome+esp32"
-    },
-    {
       "full_name": "alexgaoth/awesome-reverse-engineered",
       "url": "https://github.com/alexgaoth/awesome-reverse-engineered",
       "desc": "Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.",
-      "stars": 1603,
+      "stars": 1781,
       "lang": "Python",
       "topics": [
         "agent-skills",
@@ -4880,16 +4866,28 @@
         "claude-code",
         "decompilation"
       ],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "meta",
       "matched_query": "awesome+iot"
     },
     {
+      "full_name": "esp-rs/awesome-esp-rust",
+      "url": "https://github.com/esp-rs/awesome-esp-rust",
+      "desc": "Curated list of resources for ESP32 development in the Rust programming language",
+      "stars": 1711,
+      "lang": null,
+      "topics": [],
+      "pushed": "2026-09-14",
+      "archived": false,
+      "platform": "meta",
+      "matched_query": "awesome+esp32"
+    },
+    {
       "full_name": "iDoka/awesome-embedded-software",
       "url": "https://github.com/iDoka/awesome-embedded-software",
       "desc": ":stars: List of software (HW interfaces, libs, protocols, etc) specifically suitable for resource-constrained Embedded Systems (low-memory and low-power) like 8-bit, 16-bit and 32-bit microcontrollers.",
-      "stars": 1156,
+      "stars": 1158,
       "lang": null,
       "topics": [
         "awesome",
@@ -4908,7 +4906,7 @@
       "full_name": "s0lness/awesome-esp32",
       "url": "https://github.com/s0lness/awesome-esp32",
       "desc": "Hand-picked ESP32 projects worth building, copying, or watching run",
-      "stars": 759,
+      "stars": 768,
       "lang": null,
       "topics": [
         "awesome",
@@ -4942,7 +4940,7 @@
       "full_name": "Luyi365/awesome-embedded",
       "url": "https://github.com/Luyi365/awesome-embedded",
       "desc": "嵌入式开源库速查表，快速定位所需功能。300+ libraries for embedded dev, modularly organized, covering the common ground.",
-      "stars": 259,
+      "stars": 266,
       "lang": null,
       "topics": [
         "arduino",
@@ -4952,7 +4950,7 @@
         "c",
         "embedded"
       ],
-      "pushed": "2026-10-27",
+      "pushed": "2026-12-04",
       "archived": false,
       "platform": "meta",
       "matched_query": "awesome+arduino"
@@ -5001,7 +4999,7 @@
       "full_name": "OpenStickCommunity/GP2040-CE",
       "url": "https://github.com/OpenStickCommunity/GP2040-CE",
       "desc": "Multi-Platform Gamepad Firmware for Raspberry Pi Pico and other RP2040 boards",
-      "stars": 2610,
+      "stars": 2620,
       "lang": "C++",
       "topics": [
         "arcade",
@@ -5011,7 +5009,7 @@
         "joystick",
         "raspberry-pi-pico"
       ],
-      "pushed": "2026-11-27",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "RP2040",
       "matched_query": "rp2040+firmware"
@@ -5020,7 +5018,7 @@
       "full_name": "MaJerle/stm32f429",
       "url": "https://github.com/MaJerle/stm32f429",
       "desc": "Keil projects and libraries for STM32F4xx devices",
-      "stars": 2535,
+      "stars": 2536,
       "lang": "C",
       "topics": [
         "discovery-board",
@@ -5037,7 +5035,7 @@
       "full_name": "rmk-rs/rmk",
       "url": "https://github.com/rmk-rs/rmk",
       "desc": "A modern, easy-to-use, and feature-rich keyboard firmware written in Rust.",
-      "stars": 1824,
+      "stars": 1833,
       "lang": "Rust",
       "topics": [
         "cortex-m",
@@ -5047,7 +5045,7 @@
         "keyboard",
         "keyboard-firmware"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "RP2040",
       "matched_query": "rp2040+firmware"
@@ -5056,7 +5054,7 @@
       "full_name": "kritishmohapatra/100_Days_100_IoT_Projects",
       "url": "https://github.com/kritishmohapatra/100_Days_100_IoT_Projects",
       "desc": "A 100-day challenge exploring IoT and embedded systems using ESP32, ESP8266, and Raspberry Pi Pico with MicroPython. Each day covers a new sensor or module with complete code, circuit diagram, and explanation.",
-      "stars": 1615,
+      "stars": 1628,
       "lang": "Python",
       "topics": [
         "100daysofcode",
@@ -5075,10 +5073,10 @@
       "full_name": "WeebLabs/DSPi",
       "url": "https://github.com/WeebLabs/DSPi",
       "desc": "A fully featured audio DSP firmware for the Raspberry Pi Pico (RP2040) and Pico 2 (RP2350).  Official Discord: https://discord.gg/RCyqxAQ5xS",
-      "stars": 1431,
+      "stars": 1462,
       "lang": "C",
       "topics": [],
-      "pushed": "2026-11-28",
+      "pushed": "2026-12-07",
       "archived": false,
       "platform": "RP2040",
       "matched_query": "rp2040+firmware"
@@ -5087,7 +5085,7 @@
       "full_name": "STMicroelectronics/STM32CubeF4",
       "url": "https://github.com/STMicroelectronics/STM32CubeF4",
       "desc": "STM32Cube MCU Full Package for the STM32F4 series - (HAL + LL Drivers, CMSIS Core, CMSIS Device, MW libraries plus a set of Projects running on all boards provided by ST (Nucleo, Evaluation and Discovery Kits))",
-      "stars": 1376,
+      "stars": 1380,
       "lang": "C",
       "topics": [
         "stm32cube-mcu-package"
@@ -5101,7 +5099,7 @@
       "full_name": "raspberrypi/debugprobe",
       "url": "https://github.com/raspberrypi/debugprobe",
       "desc": "Firmware source and binaries for the RP2040-based Debug Probe accessory",
-      "stars": 1300,
+      "stars": 1309,
       "lang": "C",
       "topics": [],
       "pushed": "2026-10-02",
@@ -5113,7 +5111,7 @@
       "full_name": "swiftlang/swift-embedded-examples",
       "url": "https://github.com/swiftlang/swift-embedded-examples",
       "desc": "A collection of example projects using Embedded Swift",
-      "stars": 1049,
+      "stars": 1050,
       "lang": "Swift",
       "topics": [
         "embedded",
@@ -5123,7 +5121,7 @@
         "raspberrypi",
         "stm32"
       ],
-      "pushed": "2026-11-29",
+      "pushed": "2026-12-01",
       "archived": false,
       "platform": "STM32",
       "matched_query": "stm32+projects"
@@ -5132,7 +5130,7 @@
       "full_name": "STMicroelectronics/STM32CubeH7",
       "url": "https://github.com/STMicroelectronics/STM32CubeH7",
       "desc": "STM32Cube MCU Full Package for the STM32H7 series - (HAL + LL Drivers, CMSIS Core, CMSIS Device, MW libraries plus a set of Projects running on all boards provided by ST (Nucleo, Evaluation and Discovery Kits))",
-      "stars": 777,
+      "stars": 781,
       "lang": "C",
       "topics": [
         "stm32",
@@ -5148,7 +5146,7 @@
       "full_name": "MYaqoobEmbedded/STM32-Tutorials",
       "url": "https://github.com/MYaqoobEmbedded/STM32-Tutorials",
       "desc": "This folder contains all my STM32 programming projects shared on YouTube",
-      "stars": 761,
+      "stars": 762,
       "lang": "C",
       "topics": [],
       "pushed": "2022-08-01",
@@ -5160,12 +5158,12 @@
       "full_name": "STMicroelectronics/STM32CubeF1",
       "url": "https://github.com/STMicroelectronics/STM32CubeF1",
       "desc": "STM32Cube MCU Full Package for the STM32F1 series - (HAL + LL Drivers, CMSIS Core, CMSIS Device, MW libraries plus a set of Projects running on all boards provided by ST (Nucleo, Evaluation and Discovery Kits))",
-      "stars": 759,
+      "stars": 762,
       "lang": "HTML",
       "topics": [
         "stm32cube-mcu-package"
       ],
-      "pushed": "2026-09-16",
+      "pushed": "2026-12-04",
       "archived": false,
       "platform": "STM32",
       "matched_query": "stm32+projects"
@@ -5174,7 +5172,7 @@
       "full_name": "zacharyweiss/magspoof_flipper",
       "url": "https://github.com/zacharyweiss/magspoof_flipper",
       "desc": "Port of Samy Kamkar's MagSpoof project (http://samy.pl/magspoof/) to the Flipper Zero. Enables wireless emulation of magstripe data, primarily over GPIO, with additional experimental internal TX.",
-      "stars": 743,
+      "stars": 744,
       "lang": "C",
       "topics": [
         "flipper",
@@ -5193,12 +5191,12 @@
       "full_name": "STMicroelectronics/STM32Cube_MCU_Overall_Offer",
       "url": "https://github.com/STMicroelectronics/STM32Cube_MCU_Overall_Offer",
       "desc": "This repo describes all STM32 MCU related GitHub projects. The open source offer for the STM32 MCU products",
-      "stars": 742,
+      "stars": 743,
       "lang": null,
       "topics": [
         "stm32cube"
       ],
-      "pushed": "2026-11-02",
+      "pushed": "2026-12-01",
       "archived": false,
       "platform": "STM32",
       "matched_query": "stm32+projects"
@@ -5207,7 +5205,7 @@
       "full_name": "ffenix113/zigbee_home",
       "url": "https://github.com/ffenix113/zigbee_home",
       "desc": "Project to provide functionality similar to ESPHome but for Zigbee instead of WiFi for nRF52, nRF53 & nRF54L",
-      "stars": 673,
+      "stars": 672,
       "lang": "Go",
       "topics": [
         "esphome",
@@ -5263,10 +5261,10 @@
       "full_name": "controllerstech/STM32-HAL",
       "url": "https://github.com/controllerstech/STM32-HAL",
       "desc": "STM32 Projects",
-      "stars": 482,
+      "stars": 484,
       "lang": "C",
       "topics": [],
-      "pushed": "2026-11-21",
+      "pushed": "2026-11-30",
       "archived": false,
       "platform": "STM32",
       "matched_query": "stm32+projects"
@@ -5275,7 +5273,7 @@
       "full_name": "Paciente8159/uCNC",
       "url": "https://github.com/Paciente8159/uCNC",
       "desc": "µCNC - Universal CNC firmware for microcontrollers",
-      "stars": 464,
+      "stars": 465,
       "lang": "C",
       "topics": [
         "arduino",
@@ -5285,7 +5283,7 @@
         "esp32-c3",
         "esp32-s3"
       ],
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-03",
       "archived": false,
       "platform": "RP2040",
       "matched_query": "rp2040+firmware"
@@ -5323,7 +5321,7 @@
         "raspberry-pi-pico-w",
         "vscode"
       ],
-      "pushed": "2026-11-23",
+      "pushed": "2026-12-06",
       "archived": false,
       "platform": "RP2040",
       "matched_query": "raspberry+pi+pico+projects"
@@ -5332,7 +5330,7 @@
       "full_name": "raspberrypi/pico-vscode",
       "url": "https://github.com/raspberrypi/pico-vscode",
       "desc": "The official VS Code extension for Raspberry Pi Pico development. It includes several features to simplify project creation and deployment.",
-      "stars": 305,
+      "stars": 306,
       "lang": "TypeScript",
       "topics": [],
       "pushed": "2026-11-13",
@@ -5375,7 +5373,7 @@
       "full_name": "espressif/book-esp32c3-iot-projects",
       "url": "https://github.com/espressif/book-esp32c3-iot-projects",
       "desc": "《ESP32-C3 物联网工程开发实战》配套代码",
-      "stars": 191,
+      "stars": 192,
       "lang": "Swift",
       "topics": [],
       "pushed": "2023-01-04",
